@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "google-account",
+    "name": "Google Account",
+    "category": "google",
+    "domain": "accounts.google.com",
+    "url": "https://accounts.google.com"
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "category": "google",
+    "domain": "mail.google.com",
+    "url": "https://mail.google.com"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "category": "google",
+    "domain": "youtube.com",
+    "url": "https://youtube.com"
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "category": "google",
+    "domain": "drive.google.com",
+    "url": "https://drive.google.com"
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "category": "google",
+    "domain": "calendar.google.com",
+    "url": "https://calendar.google.com"
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "category": "google",
+    "domain": "docs.google.com",
+    "url": "https://docs.google.com"
+  },
+  {
+    "id": "google-meet",
+    "name": "Google Meet",
+    "category": "google",
+    "domain": "meet.google.com",
+    "url": "https://meet.google.com"
+  },
+  {
+    "id": "google-photos",
+    "name": "Google Photos",
+    "category": "google",
+    "domain": "photos.google.com",
+    "url": "https://photos.google.com"
+  },
+  {
+    "id": "google-ads",
+    "name": "Google Ads",
+    "category": "google",
+    "domain": "ads.google.com",
+    "url": "https://ads.google.com"
+  },
+  {
+    "id": "google-analytics",
+    "name": "Google Analytics",
+    "category": "google",
+    "domain": "analytics.google.com",
+    "url": "https://analytics.google.com"
+  },
+  {
+    "id": "google-cloud",
+    "name": "Google Cloud",
+    "category": "google",
+    "domain": "console.cloud.google.com",
+    "url": "https://console.cloud.google.com"
+  },
+  {
+    "id": "google-admin",
+    "name": "Google Admin",
+    "category": "google",
+    "domain": "admin.google.com",
+    "url": "https://admin.google.com"
+  },
+  {
+    "id": "microsoft-account",
+    "name": "Microsoft Account",
+    "category": "microsoft",
+    "domain": "account.microsoft.com",
+    "url": "https://account.microsoft.com"
+  },
+  {
+    "id": "outlook",
+    "name": "Outlook",
+    "category": "microsoft",
+    "domain": "outlook.live.com",
+    "url": "https://outlook.live.com"
+  },
+  {
+    "id": "onedrive",
+    "name": "OneDrive",
+    "category": "microsoft",
+    "domain": "onedrive.live.com",
+    "url": "https://onedrive.live.com"
+  },
+  {
+    "id": "word-online",
+    "name": "Word Online",
+    "category": "microsoft",
+    "domain": "word.cloud.microsoft",
+    "url": "https://word.cloud.microsoft"
+  },
+  {
+    "id": "excel-online",
+    "name": "Excel Online",
+    "category": "microsoft",
+    "domain": "excel.cloud.microsoft",
+    "url": "https://excel.cloud.microsoft"
+  },
+  {
+    "id": "powerpoint-online",
+    "name": "PowerPoint Online",
+    "category": "microsoft",
+    "domain": "powerpoint.cloud.microsoft",
+    "url": "https://powerpoint.cloud.microsoft"
+  },
+  {
+    "id": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "category": "microsoft",
+    "domain": "teams.microsoft.com",
+    "url": "https://teams.microsoft.com"
+  },
+  {
+    "id": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "category": "microsoft",
+    "domain": "portal.azure.com",
+    "url": "https://portal.azure.com"
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "category": "microsoft",
+    "domain": "microsoft365.com",
+    "url": "https://microsoft365.com"
+  },
+  {
+    "id": "xbox",
+    "name": "Xbox",
+    "category": "microsoft",
+    "domain": "xbox.com",
+    "url": "https://xbox.com"
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "ai",
+    "domain": "chatgpt.com",
+    "url": "https://chatgpt.com"
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "category": "ai",
+    "domain": "manus.im",
+    "url": "https://manus.im"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "ai",
+    "domain": "claude.ai",
+    "url": "https://claude.ai"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "category": "ai",
+    "domain": "gemini.google.com",
+    "url": "https://gemini.google.com"
+  },
+  {
+    "id": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "category": "ai",
+    "domain": "copilot.microsoft.com",
+    "url": "https://copilot.microsoft.com"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "category": "ai",
+    "domain": "perplexity.ai",
+    "url": "https://perplexity.ai"
+  },
+  {
+    "id": "poe",
+    "name": "Poe",
+    "category": "ai",
+    "domain": "poe.com",
+    "url": "https://poe.com"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "category": "ai",
+    "domain": "chat.deepseek.com",
+    "url": "https://chat.deepseek.com"
+  },
+  {
+    "id": "mistral-le-chat",
+    "name": "Mistral Le Chat",
+    "category": "ai",
+    "domain": "chat.mistral.ai",
+    "url": "https://chat.mistral.ai"
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "category": "ai",
+    "domain": "grok.com",
+    "url": "https://grok.com"
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "category": "ai",
+    "domain": "huggingface.co",
+    "url": "https://huggingface.co"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "category": "ai",
+    "domain": "openrouter.ai",
+    "url": "https://openrouter.ai"
+  },
+  {
+    "id": "character-ai",
+    "name": "Character.AI",
+    "category": "ai",
+    "domain": "character.ai",
+    "url": "https://character.ai"
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "ai",
+    "domain": "midjourney.com",
+    "url": "https://midjourney.com"
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "category": "ai",
+    "domain": "notion.so",
+    "url": "https://notion.so"
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "category": "social",
+    "domain": "instagram.com",
+    "url": "https://instagram.com"
+  },
+  {
+    "id": "facebook",
+    "name": "Facebook",
+    "category": "social",
+    "domain": "facebook.com",
+    "url": "https://facebook.com"
+  },
+  {
+    "id": "x",
+    "name": "X",
+    "category": "social",
+    "domain": "x.com",
+    "url": "https://x.com"
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "category": "social",
+    "domain": "tiktok.com",
+    "url": "https://tiktok.com"
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "category": "social",
+    "domain": "reddit.com",
+    "url": "https://reddit.com"
+  },
+  {
+    "id": "pinterest",
+    "name": "Pinterest",
+    "category": "social",
+    "domain": "pinterest.com",
+    "url": "https://pinterest.com"
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "category": "social",
+    "domain": "linkedin.com",
+    "url": "https://linkedin.com"
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "category": "social",
+    "domain": "discord.com",
+    "url": "https://discord.com"
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "category": "social",
+    "domain": "slack.com",
+    "url": "https://slack.com"
+  },
+  {
+    "id": "whatsapp-web",
+    "name": "WhatsApp Web",
+    "category": "social",
+    "domain": "web.whatsapp.com",
+    "url": "https://web.whatsapp.com"
+  },
+  {
+    "id": "telegram-web",
+    "name": "Telegram Web",
+    "category": "social",
+    "domain": "web.telegram.org",
+    "url": "https://web.telegram.org"
+  },
+  {
+    "id": "snapchat",
+    "name": "Snapchat",
+    "category": "social",
+    "domain": "snapchat.com",
+    "url": "https://snapchat.com"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "development",
+    "domain": "github.com",
+    "url": "https://github.com"
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "category": "development",
+    "domain": "gitlab.com",
+    "url": "https://gitlab.com"
+  },
+  {
+    "id": "bitbucket",
+    "name": "Bitbucket",
+    "category": "development",
+    "domain": "bitbucket.org",
+    "url": "https://bitbucket.org"
+  },
+  {
+    "id": "stack-overflow",
+    "name": "Stack Overflow",
+    "category": "development",
+    "domain": "stackoverflow.com",
+    "url": "https://stackoverflow.com"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "category": "development",
+    "domain": "vercel.com",
+    "url": "https://vercel.com"
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "category": "development",
+    "domain": "app.netlify.com",
+    "url": "https://app.netlify.com"
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "category": "development",
+    "domain": "replit.com",
+    "url": "https://replit.com"
+  },
+  {
+    "id": "codepen",
+    "name": "CodePen",
+    "category": "development",
+    "domain": "codepen.io",
+    "url": "https://codepen.io"
+  },
+  {
+    "id": "npm",
+    "name": "npm",
+    "category": "development",
+    "domain": "npmjs.com",
+    "url": "https://npmjs.com"
+  },
+  {
+    "id": "docker-hub",
+    "name": "Docker Hub",
+    "category": "development",
+    "domain": "hub.docker.com",
+    "url": "https://hub.docker.com"
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "development",
+    "domain": "cloud.digitalocean.com",
+    "url": "https://cloud.digitalocean.com"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "category": "development",
+    "domain": "dash.cloudflare.com",
+    "url": "https://dash.cloudflare.com"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "category": "development",
+    "domain": "supabase.com",
+    "url": "https://supabase.com"
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "category": "development",
+    "domain": "console.firebase.google.com",
+    "url": "https://console.firebase.google.com"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "category": "development",
+    "domain": "linear.app",
+    "url": "https://linear.app"
+  },
+  {
+    "id": "jira",
+    "name": "Jira",
+    "category": "development",
+    "domain": "atlassian.com/software/jira",
+    "url": "https://atlassian.com/software/jira"
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "category": "development",
+    "domain": "postman.com",
+    "url": "https://postman.com"
+  },
+  {
+    "id": "jetbrains-account",
+    "name": "JetBrains Account",
+    "category": "development",
+    "domain": "account.jetbrains.com",
+    "url": "https://account.jetbrains.com"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "productivity",
+    "domain": "notion.so",
+    "url": "https://notion.so"
+  },
+  {
+    "id": "trello",
+    "name": "Trello",
+    "category": "productivity",
+    "domain": "trello.com",
+    "url": "https://trello.com"
+  },
+  {
+    "id": "asana",
+    "name": "Asana",
+    "category": "productivity",
+    "domain": "asana.com",
+    "url": "https://asana.com"
+  },
+  {
+    "id": "monday-com",
+    "name": "monday.com",
+    "category": "productivity",
+    "domain": "monday.com",
+    "url": "https://monday.com"
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "category": "productivity",
+    "domain": "clickup.com",
+    "url": "https://clickup.com"
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable",
+    "category": "productivity",
+    "domain": "airtable.com",
+    "url": "https://airtable.com"
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist",
+    "category": "productivity",
+    "domain": "todoist.com",
+    "url": "https://todoist.com"
+  },
+  {
+    "id": "evernote",
+    "name": "Evernote",
+    "category": "productivity",
+    "domain": "evernote.com",
+    "url": "https://evernote.com"
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "category": "productivity",
+    "domain": "dropbox.com",
+    "url": "https://dropbox.com"
+  },
+  {
+    "id": "box",
+    "name": "Box",
+    "category": "productivity",
+    "domain": "box.com",
+    "url": "https://box.com"
+  },
+  {
+    "id": "zoom",
+    "name": "Zoom",
+    "category": "productivity",
+    "domain": "zoom.us",
+    "url": "https://zoom.us"
+  },
+  {
+    "id": "calendly",
+    "name": "Calendly",
+    "category": "productivity",
+    "domain": "calendly.com",
+    "url": "https://calendly.com"
+  },
+  {
+    "id": "docusign",
+    "name": "DocuSign",
+    "category": "productivity",
+    "domain": "docusign.com",
+    "url": "https://docusign.com"
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "category": "productivity",
+    "domain": "grammarly.com",
+    "url": "https://grammarly.com"
+  },
+  {
+    "id": "miro",
+    "name": "Miro",
+    "category": "productivity",
+    "domain": "miro.com",
+    "url": "https://miro.com"
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence",
+    "category": "productivity",
+    "domain": "atlassian.com/software/confluence",
+    "url": "https://atlassian.com/software/confluence"
+  },
+  {
+    "id": "amazon-web-services",
+    "name": "Amazon Web Services",
+    "category": "cloud",
+    "domain": "console.aws.amazon.com",
+    "url": "https://console.aws.amazon.com"
+  },
+  {
+    "id": "oracle-cloud",
+    "name": "Oracle Cloud",
+    "category": "cloud",
+    "domain": "cloud.oracle.com",
+    "url": "https://cloud.oracle.com"
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku",
+    "category": "cloud",
+    "domain": "dashboard.heroku.com",
+    "url": "https://dashboard.heroku.com"
+  },
+  {
+    "id": "render",
+    "name": "Render",
+    "category": "cloud",
+    "domain": "dashboard.render.com",
+    "url": "https://dashboard.render.com"
+  },
+  {
+    "id": "fly-io",
+    "name": "Fly.io",
+    "category": "cloud",
+    "domain": "fly.io",
+    "url": "https://fly.io"
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "category": "cloud",
+    "domain": "railway.app",
+    "url": "https://railway.app"
+  },
+  {
+    "id": "mongodb-atlas",
+    "name": "MongoDB Atlas",
+    "category": "cloud",
+    "domain": "cloud.mongodb.com",
+    "url": "https://cloud.mongodb.com"
+  },
+  {
+    "id": "planetscale",
+    "name": "PlanetScale",
+    "category": "cloud",
+    "domain": "planetscale.com",
+    "url": "https://planetscale.com"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "category": "cloud",
+    "domain": "console.neon.tech",
+    "url": "https://console.neon.tech"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "category": "cloud",
+    "domain": "sentry.io",
+    "url": "https://sentry.io"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "design",
+    "domain": "figma.com",
+    "url": "https://figma.com"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "design",
+    "domain": "canva.com",
+    "url": "https://canva.com"
+  },
+  {
+    "id": "adobe-creative-cloud",
+    "name": "Adobe Creative Cloud",
+    "category": "design",
+    "domain": "creativecloud.adobe.com",
+    "url": "https://creativecloud.adobe.com"
+  },
+  {
+    "id": "adobe-express",
+    "name": "Adobe Express",
+    "category": "design",
+    "domain": "express.adobe.com",
+    "url": "https://express.adobe.com"
+  },
+  {
+    "id": "behance",
+    "name": "Behance",
+    "category": "design",
+    "domain": "behance.net",
+    "url": "https://behance.net"
+  },
+  {
+    "id": "dribbble",
+    "name": "Dribbble",
+    "category": "design",
+    "domain": "dribbble.com",
+    "url": "https://dribbble.com"
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "category": "design",
+    "domain": "framer.com",
+    "url": "https://framer.com"
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "category": "design",
+    "domain": "webflow.com",
+    "url": "https://webflow.com"
+  },
+  {
+    "id": "sketch",
+    "name": "Sketch",
+    "category": "design",
+    "domain": "sketch.com",
+    "url": "https://sketch.com"
+  },
+  {
+    "id": "unsplash",
+    "name": "Unsplash",
+    "category": "design",
+    "domain": "unsplash.com",
+    "url": "https://unsplash.com"
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "category": "finance",
+    "domain": "paypal.com",
+    "url": "https://paypal.com"
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "category": "finance",
+    "domain": "dashboard.stripe.com",
+    "url": "https://dashboard.stripe.com"
+  },
+  {
+    "id": "wise",
+    "name": "Wise",
+    "category": "finance",
+    "domain": "wise.com",
+    "url": "https://wise.com"
+  },
+  {
+    "id": "revolut",
+    "name": "Revolut",
+    "category": "finance",
+    "domain": "revolut.com",
+    "url": "https://revolut.com"
+  },
+  {
+    "id": "coinbase",
+    "name": "Coinbase",
+    "category": "finance",
+    "domain": "coinbase.com",
+    "url": "https://coinbase.com"
+  },
+  {
+    "id": "binance",
+    "name": "Binance",
+    "category": "finance",
+    "domain": "binance.com",
+    "url": "https://binance.com"
+  },
+  {
+    "id": "kraken",
+    "name": "Kraken",
+    "category": "finance",
+    "domain": "kraken.com",
+    "url": "https://kraken.com"
+  },
+  {
+    "id": "robinhood",
+    "name": "Robinhood",
+    "category": "finance",
+    "domain": "robinhood.com",
+    "url": "https://robinhood.com"
+  },
+  {
+    "id": "fidelity",
+    "name": "Fidelity",
+    "category": "finance",
+    "domain": "fidelity.com",
+    "url": "https://fidelity.com"
+  },
+  {
+    "id": "quickbooks",
+    "name": "QuickBooks",
+    "category": "finance",
+    "domain": "quickbooks.intuit.com",
+    "url": "https://quickbooks.intuit.com"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "category": "shopping",
+    "domain": "amazon.com",
+    "url": "https://amazon.com"
+  },
+  {
+    "id": "ebay",
+    "name": "eBay",
+    "category": "shopping",
+    "domain": "ebay.com",
+    "url": "https://ebay.com"
+  },
+  {
+    "id": "etsy",
+    "name": "Etsy",
+    "category": "shopping",
+    "domain": "etsy.com",
+    "url": "https://etsy.com"
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart",
+    "category": "shopping",
+    "domain": "walmart.com",
+    "url": "https://walmart.com"
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "category": "shopping",
+    "domain": "shopify.com",
+    "url": "https://shopify.com"
+  },
+  {
+    "id": "aliexpress",
+    "name": "AliExpress",
+    "category": "shopping",
+    "domain": "aliexpress.com",
+    "url": "https://aliexpress.com"
+  },
+  {
+    "id": "mercado-livre",
+    "name": "Mercado Livre",
+    "category": "shopping",
+    "domain": "mercadolivre.com.br",
+    "url": "https://mercadolivre.com.br"
+  },
+  {
+    "id": "magalu",
+    "name": "Magalu",
+    "category": "shopping",
+    "domain": "magazineluiza.com.br",
+    "url": "https://magazineluiza.com.br"
+  },
+  {
+    "id": "shopee",
+    "name": "Shopee",
+    "category": "shopping",
+    "domain": "shopee.com.br",
+    "url": "https://shopee.com.br"
+  },
+  {
+    "id": "shein",
+    "name": "SHEIN",
+    "category": "shopping",
+    "domain": "shein.com",
+    "url": "https://shein.com"
+  },
+  {
+    "id": "coursera",
+    "name": "Coursera",
+    "category": "education",
+    "domain": "coursera.org",
+    "url": "https://coursera.org"
+  },
+  {
+    "id": "udemy",
+    "name": "Udemy",
+    "category": "education",
+    "domain": "udemy.com",
+    "url": "https://udemy.com"
+  },
+  {
+    "id": "khan-academy",
+    "name": "Khan Academy",
+    "category": "education",
+    "domain": "khanacademy.org",
+    "url": "https://khanacademy.org"
+  },
+  {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "category": "education",
+    "domain": "duolingo.com",
+    "url": "https://duolingo.com"
+  },
+  {
+    "id": "edx",
+    "name": "edX",
+    "category": "education",
+    "domain": "edx.org",
+    "url": "https://edx.org"
+  },
+  {
+    "id": "quizlet",
+    "name": "Quizlet",
+    "category": "education",
+    "domain": "quizlet.com",
+    "url": "https://quizlet.com"
+  },
+  {
+    "id": "moodlecloud",
+    "name": "MoodleCloud",
+    "category": "education",
+    "domain": "moodlecloud.com",
+    "url": "https://moodlecloud.com"
+  },
+  {
+    "id": "google-classroom",
+    "name": "Google Classroom",
+    "category": "education",
+    "domain": "classroom.google.com",
+    "url": "https://classroom.google.com"
+  },
+  {
+    "id": "brilliant",
+    "name": "Brilliant",
+    "category": "education",
+    "domain": "brilliant.org",
+    "url": "https://brilliant.org"
+  },
+  {
+    "id": "chegg",
+    "name": "Chegg",
+    "category": "education",
+    "domain": "chegg.com",
+    "url": "https://chegg.com"
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "category": "streaming",
+    "domain": "netflix.com",
+    "url": "https://netflix.com"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "category": "streaming",
+    "domain": "open.spotify.com",
+    "url": "https://open.spotify.com"
+  },
+  {
+    "id": "twitch",
+    "name": "Twitch",
+    "category": "streaming",
+    "domain": "twitch.tv",
+    "url": "https://twitch.tv"
+  },
+  {
+    "id": "hulu",
+    "name": "Hulu",
+    "category": "streaming",
+    "domain": "hulu.com",
+    "url": "https://hulu.com"
+  },
+  {
+    "id": "disney",
+    "name": "Disney+",
+    "category": "streaming",
+    "domain": "disneyplus.com",
+    "url": "https://disneyplus.com"
+  },
+  {
+    "id": "max",
+    "name": "Max",
+    "category": "streaming",
+    "domain": "max.com",
+    "url": "https://max.com"
+  },
+  {
+    "id": "prime-video",
+    "name": "Prime Video",
+    "category": "streaming",
+    "domain": "primevideo.com",
+    "url": "https://primevideo.com"
+  },
+  {
+    "id": "apple-music",
+    "name": "Apple Music",
+    "category": "streaming",
+    "domain": "music.apple.com",
+    "url": "https://music.apple.com"
+  },
+  {
+    "id": "soundcloud",
+    "name": "SoundCloud",
+    "category": "streaming",
+    "domain": "soundcloud.com",
+    "url": "https://soundcloud.com"
+  },
+  {
+    "id": "crunchyroll",
+    "name": "Crunchyroll",
+    "category": "streaming",
+    "domain": "crunchyroll.com",
+    "url": "https://crunchyroll.com"
+  },
+  {
+    "id": "airbnb",
+    "name": "Airbnb",
+    "category": "travel",
+    "domain": "airbnb.com",
+    "url": "https://airbnb.com"
+  },
+  {
+    "id": "booking-com",
+    "name": "Booking.com",
+    "category": "travel",
+    "domain": "booking.com",
+    "url": "https://booking.com"
+  },
+  {
+    "id": "expedia",
+    "name": "Expedia",
+    "category": "travel",
+    "domain": "expedia.com",
+    "url": "https://expedia.com"
+  },
+  {
+    "id": "uber",
+    "name": "Uber",
+    "category": "travel",
+    "domain": "uber.com",
+    "url": "https://uber.com"
+  },
+  {
+    "id": "lyft",
+    "name": "Lyft",
+    "category": "travel",
+    "domain": "lyft.com",
+    "url": "https://lyft.com"
+  },
+  {
+    "id": "trip-com",
+    "name": "Trip.com",
+    "category": "travel",
+    "domain": "trip.com",
+    "url": "https://trip.com"
+  },
+  {
+    "id": "tripadvisor",
+    "name": "Tripadvisor",
+    "category": "travel",
+    "domain": "tripadvisor.com",
+    "url": "https://tripadvisor.com"
+  },
+  {
+    "id": "openai-api-platform",
+    "name": "OpenAI API Platform",
+    "category": "ai",
+    "domain": "platform.openai.com",
+    "url": "https://platform.openai.com"
+  },
+  {
+    "id": "google-ai-studio",
+    "name": "Google AI Studio",
+    "category": "ai",
+    "domain": "aistudio.google.com",
+    "url": "https://aistudio.google.com"
+  },
+  {
+    "id": "notebooklm",
+    "name": "NotebookLM",
+    "category": "ai",
+    "domain": "notebooklm.google.com",
+    "url": "https://notebooklm.google.com"
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "ai",
+    "domain": "github.com/features/copilot",
+    "url": "https://github.com/features/copilot"
+  },
+  {
+    "id": "amazon-bedrock",
+    "name": "Amazon Bedrock",
+    "category": "ai",
+    "domain": "console.aws.amazon.com/bedrock",
+    "url": "https://console.aws.amazon.com/bedrock"
+  },
+  {
+    "id": "azure-ai-foundry",
+    "name": "Azure AI Foundry",
+    "category": "ai",
+    "domain": "ai.azure.com",
+    "url": "https://ai.azure.com"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "category": "ai",
+    "domain": "dashboard.cohere.com",
+    "url": "https://dashboard.cohere.com"
+  },
+  {
+    "id": "ai21-studio",
+    "name": "AI21 Studio",
+    "category": "ai",
+    "domain": "studio.ai21.com",
+    "url": "https://studio.ai21.com"
+  },
+  {
+    "id": "writer",
+    "name": "Writer",
+    "category": "ai",
+    "domain": "writer.com",
+    "url": "https://writer.com"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "category": "ai",
+    "domain": "runwayml.com",
+    "url": "https://runwayml.com"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "ai",
+    "domain": "elevenlabs.io",
+    "url": "https://elevenlabs.io"
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "category": "ai",
+    "domain": "suno.com",
+    "url": "https://suno.com"
+  },
+  {
+    "id": "leonardo-ai",
+    "name": "Leonardo AI",
+    "category": "ai",
+    "domain": "leonardo.ai",
+    "url": "https://leonardo.ai"
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "category": "ai",
+    "domain": "ideogram.ai",
+    "url": "https://ideogram.ai"
+  },
+  {
+    "id": "recraft",
+    "name": "Recraft",
+    "category": "ai",
+    "domain": "recraft.ai",
+    "url": "https://recraft.ai"
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "category": "ai",
+    "domain": "krea.ai",
+    "url": "https://krea.ai"
+  },
+  {
+    "id": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "category": "ai",
+    "domain": "lumalabs.ai/dream-machine",
+    "url": "https://lumalabs.ai/dream-machine"
+  },
+  {
+    "id": "pika",
+    "name": "Pika",
+    "category": "ai",
+    "domain": "pika.art",
+    "url": "https://pika.art"
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "category": "ai",
+    "domain": "gamma.app",
+    "url": "https://gamma.app"
+  },
+  {
+    "id": "qwen-chat",
+    "name": "Qwen Chat",
+    "category": "ai",
+    "domain": "chat.qwen.ai",
+    "url": "https://chat.qwen.ai"
+  },
+  {
+    "id": "cisco-webex",
+    "name": "Cisco Webex",
+    "category": "meetings",
+    "domain": "webex.com",
+    "url": "https://webex.com"
+  },
+  {
+    "id": "jitsi-meet",
+    "name": "Jitsi Meet",
+    "category": "meetings",
+    "domain": "meet.jit.si",
+    "url": "https://meet.jit.si"
+  },
+  {
+    "id": "whereby",
+    "name": "Whereby",
+    "category": "meetings",
+    "domain": "whereby.com",
+    "url": "https://whereby.com"
+  },
+  {
+    "id": "goto-meeting",
+    "name": "GoTo Meeting",
+    "category": "meetings",
+    "domain": "goto.com/meeting",
+    "url": "https://goto.com/meeting"
+  },
+  {
+    "id": "livestorm",
+    "name": "Livestorm",
+    "category": "meetings",
+    "domain": "livestorm.co",
+    "url": "https://livestorm.co"
+  },
+  {
+    "id": "riverside",
+    "name": "Riverside",
+    "category": "meetings",
+    "domain": "riverside.fm",
+    "url": "https://riverside.fm"
+  },
+  {
+    "id": "streamyard",
+    "name": "StreamYard",
+    "category": "meetings",
+    "domain": "streamyard.com",
+    "url": "https://streamyard.com"
+  },
+  {
+    "id": "restream",
+    "name": "Restream",
+    "category": "meetings",
+    "domain": "restream.io",
+    "url": "https://restream.io"
+  },
+  {
+    "id": "crowdcast",
+    "name": "Crowdcast",
+    "category": "meetings",
+    "domain": "crowdcast.io",
+    "url": "https://crowdcast.io"
+  },
+  {
+    "id": "bigmarker",
+    "name": "BigMarker",
+    "category": "meetings",
+    "domain": "bigmarker.com",
+    "url": "https://bigmarker.com"
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "category": "meetings",
+    "domain": "butter.us",
+    "url": "https://butter.us"
+  },
+  {
+    "id": "demio",
+    "name": "Demio",
+    "category": "meetings",
+    "domain": "demio.com",
+    "url": "https://demio.com"
+  },
+  {
+    "id": "airmeet",
+    "name": "Airmeet",
+    "category": "meetings",
+    "domain": "airmeet.com",
+    "url": "https://airmeet.com"
+  },
+  {
+    "id": "adobe-connect",
+    "name": "Adobe Connect",
+    "category": "meetings",
+    "domain": "adobe.com/products/adobeconnect.html",
+    "url": "https://adobe.com/products/adobeconnect.html"
+  },
+  {
+    "id": "clickmeeting",
+    "name": "ClickMeeting",
+    "category": "meetings",
+    "domain": "clickmeeting.com",
+    "url": "https://clickmeeting.com"
+  },
+  {
+    "id": "threads",
+    "name": "Threads",
+    "category": "social_meta",
+    "domain": "threads.net",
+    "url": "https://threads.net"
+  },
+  {
+    "id": "meta-business-suite",
+    "name": "Meta Business Suite",
+    "category": "social_meta",
+    "domain": "business.facebook.com",
+    "url": "https://business.facebook.com"
+  },
+  {
+    "id": "meta-ads-manager",
+    "name": "Meta Ads Manager",
+    "category": "social_meta",
+    "domain": "adsmanager.facebook.com",
+    "url": "https://adsmanager.facebook.com"
+  },
+  {
+    "id": "meta-accounts-center",
+    "name": "Meta Accounts Center",
+    "category": "social_meta",
+    "domain": "accountscenter.facebook.com",
+    "url": "https://accountscenter.facebook.com"
+  },
+  {
+    "id": "messenger",
+    "name": "Messenger",
+    "category": "social_meta",
+    "domain": "messenger.com",
+    "url": "https://messenger.com"
+  },
+  {
+    "id": "bluesky",
+    "name": "Bluesky",
+    "category": "social_meta",
+    "domain": "bsky.app",
+    "url": "https://bsky.app"
+  },
+  {
+    "id": "mastodon",
+    "name": "Mastodon",
+    "category": "social_meta",
+    "domain": "mastodon.social",
+    "url": "https://mastodon.social"
+  },
+  {
+    "id": "weibo",
+    "name": "Weibo",
+    "category": "social_meta",
+    "domain": "weibo.com",
+    "url": "https://weibo.com"
+  },
+  {
+    "id": "wechat",
+    "name": "WeChat",
+    "category": "social_meta",
+    "domain": "weixin.qq.com",
+    "url": "https://weixin.qq.com"
+  },
+  {
+    "id": "vk",
+    "name": "VK",
+    "category": "social_meta",
+    "domain": "vk.com",
+    "url": "https://vk.com"
+  },
+  {
+    "id": "kakaotalk",
+    "name": "KakaoTalk",
+    "category": "social_meta",
+    "domain": "kakao.com",
+    "url": "https://kakao.com"
+  },
+  {
+    "id": "line",
+    "name": "LINE",
+    "category": "social_meta",
+    "domain": "line.me",
+    "url": "https://line.me"
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "category": "social_meta",
+    "domain": "signal.org",
+    "url": "https://signal.org"
+  },
+  {
+    "id": "bereal",
+    "name": "BeReal",
+    "category": "social_meta",
+    "domain": "bere.al",
+    "url": "https://bere.al"
+  },
+  {
+    "id": "lemon8",
+    "name": "Lemon8",
+    "category": "social_meta",
+    "domain": "lemon8-app.com",
+    "url": "https://lemon8-app.com"
+  },
+  {
+    "id": "quora",
+    "name": "Quora",
+    "category": "social_meta",
+    "domain": "quora.com",
+    "url": "https://quora.com"
+  },
+  {
+    "id": "medium",
+    "name": "Medium",
+    "category": "social_meta",
+    "domain": "medium.com",
+    "url": "https://medium.com"
+  },
+  {
+    "id": "patreon",
+    "name": "Patreon",
+    "category": "social_meta",
+    "domain": "patreon.com",
+    "url": "https://patreon.com"
+  },
+  {
+    "id": "substack",
+    "name": "Substack",
+    "category": "social_meta",
+    "domain": "substack.com",
+    "url": "https://substack.com"
+  },
+  {
+    "id": "nextdoor",
+    "name": "Nextdoor",
+    "category": "social_meta",
+    "domain": "nextdoor.com",
+    "url": "https://nextdoor.com"
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "category": "office",
+    "domain": "docs.google.com/spreadsheets",
+    "url": "https://docs.google.com/spreadsheets"
+  },
+  {
+    "id": "google-slides",
+    "name": "Google Slides",
+    "category": "office",
+    "domain": "docs.google.com/presentation",
+    "url": "https://docs.google.com/presentation"
+  },
+  {
+    "id": "google-forms",
+    "name": "Google Forms",
+    "category": "office",
+    "domain": "forms.google.com",
+    "url": "https://forms.google.com"
+  },
+  {
+    "id": "google-chat",
+    "name": "Google Chat",
+    "category": "office",
+    "domain": "chat.google.com",
+    "url": "https://chat.google.com"
+  },
+  {
+    "id": "google-sites",
+    "name": "Google Sites",
+    "category": "office",
+    "domain": "sites.google.com",
+    "url": "https://sites.google.com"
+  },
+  {
+    "id": "google-vids",
+    "name": "Google Vids",
+    "category": "office",
+    "domain": "vids.google.com",
+    "url": "https://vids.google.com"
+  },
+  {
+    "id": "microsoft-onenote",
+    "name": "Microsoft OneNote",
+    "category": "office",
+    "domain": "onenote.com",
+    "url": "https://onenote.com"
+  },
+  {
+    "id": "sharepoint",
+    "name": "SharePoint",
+    "category": "office",
+    "domain": "microsoft365.com/sharepoint",
+    "url": "https://microsoft365.com/sharepoint"
+  },
+  {
+    "id": "microsoft-loop",
+    "name": "Microsoft Loop",
+    "category": "office",
+    "domain": "loop.cloud.microsoft",
+    "url": "https://loop.cloud.microsoft"
+  },
+  {
+    "id": "microsoft-lists",
+    "name": "Microsoft Lists",
+    "category": "office",
+    "domain": "lists.microsoft.com",
+    "url": "https://lists.microsoft.com"
+  },
+  {
+    "id": "microsoft-planner",
+    "name": "Microsoft Planner",
+    "category": "office",
+    "domain": "planner.cloud.microsoft",
+    "url": "https://planner.cloud.microsoft"
+  },
+  {
+    "id": "power-bi",
+    "name": "Power BI",
+    "category": "office",
+    "domain": "app.powerbi.com",
+    "url": "https://app.powerbi.com"
+  },
+  {
+    "id": "zoho-writer",
+    "name": "Zoho Writer",
+    "category": "office",
+    "domain": "writer.zoho.com",
+    "url": "https://writer.zoho.com"
+  },
+  {
+    "id": "zoho-sheet",
+    "name": "Zoho Sheet",
+    "category": "office",
+    "domain": "sheet.zoho.com",
+    "url": "https://sheet.zoho.com"
+  },
+  {
+    "id": "zoho-show",
+    "name": "Zoho Show",
+    "category": "office",
+    "domain": "show.zoho.com",
+    "url": "https://show.zoho.com"
+  },
+  {
+    "id": "zoho-mail",
+    "name": "Zoho Mail",
+    "category": "office",
+    "domain": "mail.zoho.com",
+    "url": "https://mail.zoho.com"
+  },
+  {
+    "id": "onlyoffice",
+    "name": "ONLYOFFICE",
+    "category": "office",
+    "domain": "personal.onlyoffice.com",
+    "url": "https://personal.onlyoffice.com"
+  },
+  {
+    "id": "wps-office",
+    "name": "WPS Office",
+    "category": "office",
+    "domain": "wps.com",
+    "url": "https://wps.com"
+  },
+  {
+    "id": "proton-docs",
+    "name": "Proton Docs",
+    "category": "office",
+    "domain": "proton.me/drive/docs",
+    "url": "https://proton.me/drive/docs"
+  },
+  {
+    "id": "cryptpad",
+    "name": "CryptPad",
+    "category": "office",
+    "domain": "cryptpad.fr",
+    "url": "https://cryptpad.fr"
+  },
+  {
+    "id": "conta-azul",
+    "name": "Conta Azul",
+    "category": "erp",
+    "domain": "contaazul.com",
+    "url": "https://contaazul.com"
+  },
+  {
+    "id": "bling-erp",
+    "name": "Bling ERP",
+    "category": "erp",
+    "domain": "bling.com.br",
+    "url": "https://bling.com.br"
+  },
+  {
+    "id": "omie",
+    "name": "Omie",
+    "category": "erp",
+    "domain": "app.omie.com.br",
+    "url": "https://app.omie.com.br"
+  },
+  {
+    "id": "tiny-erp",
+    "name": "Tiny ERP",
+    "category": "erp",
+    "domain": "erp.tiny.com.br",
+    "url": "https://erp.tiny.com.br"
+  },
+  {
+    "id": "totvs",
+    "name": "TOTVS",
+    "category": "erp",
+    "domain": "totvs.com",
+    "url": "https://totvs.com"
+  },
+  {
+    "id": "sap-business-one",
+    "name": "SAP Business One",
+    "category": "erp",
+    "domain": "sap.com/products/erp/business-one.html",
+    "url": "https://sap.com/products/erp/business-one.html"
+  },
+  {
+    "id": "oracle-netsuite",
+    "name": "Oracle NetSuite",
+    "category": "erp",
+    "domain": "netsuite.com",
+    "url": "https://netsuite.com"
+  },
+  {
+    "id": "odoo",
+    "name": "Odoo",
+    "category": "erp",
+    "domain": "odoo.com",
+    "url": "https://odoo.com"
+  },
+  {
+    "id": "erpnext",
+    "name": "ERPNext",
+    "category": "erp",
+    "domain": "erpnext.com",
+    "url": "https://erpnext.com"
+  },
+  {
+    "id": "sankhya",
+    "name": "Sankhya",
+    "category": "erp",
+    "domain": "sankhya.com.br",
+    "url": "https://sankhya.com.br"
+  },
+  {
+    "id": "senior-sistemas",
+    "name": "Senior Sistemas",
+    "category": "erp",
+    "domain": "senior.com.br",
+    "url": "https://senior.com.br"
+  },
+  {
+    "id": "nibo",
+    "name": "Nibo",
+    "category": "erp",
+    "domain": "nibo.com.br",
+    "url": "https://nibo.com.br"
+  },
+  {
+    "id": "granatum",
+    "name": "Granatum",
+    "category": "erp",
+    "domain": "granatum.com.br",
+    "url": "https://granatum.com.br"
+  },
+  {
+    "id": "marketup",
+    "name": "MarketUP",
+    "category": "erp",
+    "domain": "marketup.com",
+    "url": "https://marketup.com"
+  },
+  {
+    "id": "vhsys",
+    "name": "Vhsys",
+    "category": "erp",
+    "domain": "vhsys.com.br",
+    "url": "https://vhsys.com.br"
+  },
+  {
+    "id": "linx-erp",
+    "name": "Linx ERP",
+    "category": "erp",
+    "domain": "linx.com.br",
+    "url": "https://linx.com.br"
+  },
+  {
+    "id": "xero",
+    "name": "Xero",
+    "category": "erp",
+    "domain": "xero.com",
+    "url": "https://xero.com"
+  },
+  {
+    "id": "freshbooks",
+    "name": "FreshBooks",
+    "category": "erp",
+    "domain": "freshbooks.com",
+    "url": "https://freshbooks.com"
+  },
+  {
+    "id": "sage-accounting",
+    "name": "Sage Accounting",
+    "category": "erp",
+    "domain": "sage.com",
+    "url": "https://sage.com"
+  },
+  {
+    "id": "zoho-books",
+    "name": "Zoho Books",
+    "category": "erp",
+    "domain": "books.zoho.com",
+    "url": "https://books.zoho.com"
+  },
+  {
+    "id": "wave-accounting",
+    "name": "Wave Accounting",
+    "category": "erp",
+    "domain": "waveapps.com",
+    "url": "https://waveapps.com"
+  },
+  {
+    "id": "conta-simples",
+    "name": "Conta Simples",
+    "category": "erp",
+    "domain": "contasimples.com",
+    "url": "https://contasimples.com"
+  },
+  {
+    "id": "asaas",
+    "name": "Asaas",
+    "category": "erp",
+    "domain": "asaas.com",
+    "url": "https://asaas.com"
+  },
+  {
+    "id": "sap-concur",
+    "name": "SAP Concur",
+    "category": "erp",
+    "domain": "concur.com",
+    "url": "https://concur.com"
+  },
+  {
+    "id": "totvs-fluig",
+    "name": "TOTVS Fluig",
+    "category": "erp",
+    "domain": "totvs.com/fluig",
+    "url": "https://totvs.com/fluig"
+  },
+  {
+    "id": "globoplay",
+    "name": "Globoplay",
+    "category": "streaming",
+    "domain": "globoplay.globo.com",
+    "url": "https://globoplay.globo.com"
+  },
+  {
+    "id": "paramount",
+    "name": "Paramount+",
+    "category": "streaming",
+    "domain": "paramountplus.com",
+    "url": "https://paramountplus.com"
+  },
+  {
+    "id": "apple-tv",
+    "name": "Apple TV+",
+    "category": "streaming",
+    "domain": "tv.apple.com",
+    "url": "https://tv.apple.com"
+  },
+  {
+    "id": "peacock",
+    "name": "Peacock",
+    "category": "streaming",
+    "domain": "peacocktv.com",
+    "url": "https://peacocktv.com"
+  },
+  {
+    "id": "discovery",
+    "name": "Discovery+",
+    "category": "streaming",
+    "domain": "discoveryplus.com",
+    "url": "https://discoveryplus.com"
+  },
+  {
+    "id": "dazn",
+    "name": "DAZN",
+    "category": "streaming",
+    "domain": "dazn.com",
+    "url": "https://dazn.com"
+  },
+  {
+    "id": "deezer",
+    "name": "Deezer",
+    "category": "streaming",
+    "domain": "deezer.com",
+    "url": "https://deezer.com"
+  },
+  {
+    "id": "tidal",
+    "name": "Tidal",
+    "category": "streaming",
+    "domain": "tidal.com",
+    "url": "https://tidal.com"
+  },
+  {
+    "id": "youtube-music",
+    "name": "YouTube Music",
+    "category": "streaming",
+    "domain": "music.youtube.com",
+    "url": "https://music.youtube.com"
+  },
+  {
+    "id": "youtube-tv",
+    "name": "YouTube TV",
+    "category": "streaming",
+    "domain": "tv.youtube.com",
+    "url": "https://tv.youtube.com"
+  },
+  {
+    "id": "pluto-tv",
+    "name": "Pluto TV",
+    "category": "streaming",
+    "domain": "pluto.tv",
+    "url": "https://pluto.tv"
+  },
+  {
+    "id": "plex",
+    "name": "Plex",
+    "category": "streaming",
+    "domain": "plex.tv",
+    "url": "https://plex.tv"
+  },
+  {
+    "id": "mubi",
+    "name": "Mubi",
+    "category": "streaming",
+    "domain": "mubi.com",
+    "url": "https://mubi.com"
+  },
+  {
+    "id": "audible",
+    "name": "Audible",
+    "category": "streaming",
+    "domain": "audible.com",
+    "url": "https://audible.com"
+  },
+  {
+    "id": "kindle",
+    "name": "Kindle",
+    "category": "streaming",
+    "domain": "amazon.com/kindle-dbs",
+    "url": "https://amazon.com/kindle-dbs"
+  },
+  {
+    "id": "bandcamp",
+    "name": "Bandcamp",
+    "category": "streaming",
+    "domain": "bandcamp.com",
+    "url": "https://bandcamp.com"
+  },
+  {
+    "id": "rakuten-viki",
+    "name": "Rakuten Viki",
+    "category": "streaming",
+    "domain": "viki.com",
+    "url": "https://viki.com"
+  },
+  {
+    "id": "starz",
+    "name": "Starz",
+    "category": "streaming",
+    "domain": "starz.com",
+    "url": "https://starz.com"
+  },
+  {
+    "id": "shudder",
+    "name": "Shudder",
+    "category": "streaming",
+    "domain": "shudder.com",
+    "url": "https://shudder.com"
+  },
+  {
+    "id": "curiosity-stream",
+    "name": "Curiosity Stream",
+    "category": "streaming",
+    "domain": "curiositystream.com",
+    "url": "https://curiositystream.com"
+  },
+  {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "category": "crm",
+    "domain": "salesforce.com",
+    "url": "https://salesforce.com"
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "category": "crm",
+    "domain": "hubspot.com",
+    "url": "https://hubspot.com"
+  },
+  {
+    "id": "pipedrive",
+    "name": "Pipedrive",
+    "category": "crm",
+    "domain": "pipedrive.com",
+    "url": "https://pipedrive.com"
+  },
+  {
+    "id": "zoho-crm",
+    "name": "Zoho CRM",
+    "category": "crm",
+    "domain": "zoho.com/crm",
+    "url": "https://zoho.com/crm"
+  },
+  {
+    "id": "zendesk",
+    "name": "Zendesk",
+    "category": "crm",
+    "domain": "zendesk.com",
+    "url": "https://zendesk.com"
+  },
+  {
+    "id": "freshdesk",
+    "name": "Freshdesk",
+    "category": "crm",
+    "domain": "freshdesk.com",
+    "url": "https://freshdesk.com"
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "category": "crm",
+    "domain": "intercom.com",
+    "url": "https://intercom.com"
+  },
+  {
+    "id": "help-scout",
+    "name": "Help Scout",
+    "category": "crm",
+    "domain": "helpscout.com",
+    "url": "https://helpscout.com"
+  },
+  {
+    "id": "gorgias",
+    "name": "Gorgias",
+    "category": "crm",
+    "domain": "gorgias.com",
+    "url": "https://gorgias.com"
+  },
+  {
+    "id": "kustomer",
+    "name": "Kustomer",
+    "category": "crm",
+    "domain": "kustomer.com",
+    "url": "https://kustomer.com"
+  },
+  {
+    "id": "front",
+    "name": "Front",
+    "category": "crm",
+    "domain": "front.com",
+    "url": "https://front.com"
+  },
+  {
+    "id": "freshsales",
+    "name": "Freshsales",
+    "category": "crm",
+    "domain": "freshworks.com/crm",
+    "url": "https://freshworks.com/crm"
+  },
+  {
+    "id": "terraform-cloud",
+    "name": "Terraform Cloud",
+    "category": "cloud_dev",
+    "domain": "app.terraform.io",
+    "url": "https://app.terraform.io"
+  },
+  {
+    "id": "grafana-cloud",
+    "name": "Grafana Cloud",
+    "category": "cloud_dev",
+    "domain": "grafana.com",
+    "url": "https://grafana.com"
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "category": "cloud_dev",
+    "domain": "datadoghq.com",
+    "url": "https://datadoghq.com"
+  },
+  {
+    "id": "new-relic",
+    "name": "New Relic",
+    "category": "cloud_dev",
+    "domain": "newrelic.com",
+    "url": "https://newrelic.com"
+  },
+  {
+    "id": "aiven",
+    "name": "Aiven",
+    "category": "cloud_dev",
+    "domain": "aiven.io",
+    "url": "https://aiven.io"
+  },
+  {
+    "id": "upstash",
+    "name": "Upstash",
+    "category": "cloud_dev",
+    "domain": "upstash.com",
+    "url": "https://upstash.com"
+  },
+  {
+    "id": "appwrite",
+    "name": "Appwrite",
+    "category": "cloud_dev",
+    "domain": "appwrite.io",
+    "url": "https://appwrite.io"
+  },
+  {
+    "id": "convex",
+    "name": "Convex",
+    "category": "cloud_dev",
+    "domain": "convex.dev",
+    "url": "https://convex.dev"
+  },
+  {
+    "id": "auth0",
+    "name": "Auth0",
+    "category": "cloud_dev",
+    "domain": "auth0.com",
+    "url": "https://auth0.com"
+  },
+  {
+    "id": "okta",
+    "name": "Okta",
+    "category": "cloud_dev",
+    "domain": "okta.com",
+    "url": "https://okta.com"
+  },
+  {
+    "id": "mailchimp",
+    "name": "Mailchimp",
+    "category": "marketing",
+    "domain": "mailchimp.com",
+    "url": "https://mailchimp.com"
+  },
+  {
+    "id": "klaviyo",
+    "name": "Klaviyo",
+    "category": "marketing",
+    "domain": "klaviyo.com",
+    "url": "https://klaviyo.com"
+  },
+  {
+    "id": "brevo",
+    "name": "Brevo",
+    "category": "marketing",
+    "domain": "app.brevo.com",
+    "url": "https://app.brevo.com"
+  },
+  {
+    "id": "activecampaign",
+    "name": "ActiveCampaign",
+    "category": "marketing",
+    "domain": "activecampaign.com",
+    "url": "https://activecampaign.com"
+  },
+  {
+    "id": "kit",
+    "name": "Kit",
+    "category": "marketing",
+    "domain": "kit.com",
+    "url": "https://kit.com"
+  },
+  {
+    "id": "hootsuite",
+    "name": "Hootsuite",
+    "category": "marketing",
+    "domain": "hootsuite.com",
+    "url": "https://hootsuite.com"
+  },
+  {
+    "id": "buffer",
+    "name": "Buffer",
+    "category": "marketing",
+    "domain": "buffer.com",
+    "url": "https://buffer.com"
+  },
+  {
+    "id": "later",
+    "name": "Later",
+    "category": "marketing",
+    "domain": "later.com",
+    "url": "https://later.com"
+  }
+]

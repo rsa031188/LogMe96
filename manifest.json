@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "LogMe96 — Alternador de Contas",
+  "short_name": "LogMe96",
+  "version": "1.5.0",
+  "description": "Organize 300 shortcuts with collections, search, local backups, custom cards, and multi-window opening.",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Abrir LogMe96",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  }
+}

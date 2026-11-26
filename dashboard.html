@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-layout="grid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0f14">
+  <title>LogMe96 — Quick access to your accounts</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon32.png">
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <img class="brand-icon" src="icons/icon48.png" alt="" aria-hidden="true">
+      <div class="brand-copy">
+        <h1>LogMe<span>96</span></h1>
+        <p id="tagline" data-i18n="tagline">Your accounts, all in one place.</p>
+      </div>
+      <div class="header-actions">
+        <label class="language-control"><span class="sr-only" id="language-label" data-i18n="languageLabel">Interface language</span>
+          <select id="language-select" aria-labelledby="language-label">
+            <option value="en" selected>English</option>
+            <option value="pt">Português</option>
+            <option value="es">Español</option>
+            <option value="de">Deutsch</option>
+            <option value="fr">Français</option>
+          </select>
+        </label>
+        <span class="count-pill" id="service-count">300 services</span>
+      </div>
+    </header>
+
+    <section class="appearance-toolbar" id="appearance-toolbar" aria-labelledby="appearance-title">
+      <h2 id="appearance-title" class="sr-only" data-i18n="appearanceTitle">Appearance and organization</h2>
+      <div class="appearance-control">
+        <span class="appearance-label" id="theme-label" data-i18n="themeLabel">Theme</span>
+        <div class="segmented-control" role="group" aria-labelledby="theme-label">
+          <button class="appearance-option" type="button" data-theme-value="dark" aria-pressed="true">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.1 9.4A5.7 5.7 0 0 1 6.6 2.9 5.8 5.8 0 1 0 13.1 9.4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            <span data-i18n="themeDark">Dark</span>
+          </button>
+          <button class="appearance-option" type="button" data-theme-value="light" aria-pressed="false">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="2.7" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.3v1.4M8 13.3v1.4M1.3 8h1.4m10.6 0h1.4M3.3 3.3l1 1m7.4 7.4 1 1m0-9.4-1 1m-7.4 7.4-1 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <span data-i18n="themeLight">Light</span>
+          </button>
+        </div>
+      </div>
+      <div class="appearance-control">
+        <span class="appearance-label" id="layout-label" data-i18n="layoutLabel">Shortcut layout</span>
+        <div class="segmented-control" role="group" aria-labelledby="layout-label">
+          <button class="appearance-option" type="button" data-layout-value="grid" aria-pressed="true" aria-label="Comfortable grid" data-i18n-aria="layoutGridLabel">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.8" y="1.8" width="5.1" height="5.1" rx="1" stroke="currentColor" stroke-width="1.3"/><rect x="9.1" y="1.8" width="5.1" height="5.1" rx="1" stroke="currentColor" stroke-width="1.3"/><rect x="1.8" y="9.1" width="5.1" height="5.1" rx="1" stroke="currentColor" stroke-width="1.3"/><rect x="9.1" y="9.1" width="5.1" height="5.1" rx="1" stroke="currentColor" stroke-width="1.3"/></svg>
+            <span data-i18n="layoutGrid">Comfortable grid</span>
+          </button>
+          <button class="appearance-option" type="button" data-layout-value="compact" aria-pressed="false" aria-label="Compact layout" data-i18n-aria="layoutCompactLabel">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.8" y="2" width="5.1" height="4.2" rx=".8" stroke="currentColor" stroke-width="1.3"/><rect x="9.1" y="2" width="5.1" height="4.2" rx=".8" stroke="currentColor" stroke-width="1.3"/><rect x="1.8" y="9.7" width="5.1" height="4.2" rx=".8" stroke="currentColor" stroke-width="1.3"/><rect x="9.1" y="9.7" width="5.1" height="4.2" rx=".8" stroke="currentColor" stroke-width="1.3"/></svg>
+            <span data-i18n="layoutCompact">Compact</span>
+          </button>
+          <button class="appearance-option" type="button" data-layout-value="list" aria-pressed="false" aria-label="List layout" data-i18n-aria="layoutListLabel">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5.2 3.2h8M5.2 8h8m-8 4.8h8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="2.3" cy="3.2" r=".8" fill="currentColor"/><circle cx="2.3" cy="8" r=".8" fill="currentColor"/><circle cx="2.3" cy="12.8" r=".8" fill="currentColor"/></svg>
+            <span data-i18n="layoutList">List</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero" aria-label="Quick access" data-i18n-aria="heroLabel">
+      <div class="hero-copy">
+        <p class="eyebrow" id="eyebrow" data-i18n="eyebrow">LOGIN SHORTCUTS</p>
+        <h2 id="hero-title" data-i18n="heroTitle">Get where you need to be.</h2>
+        <p class="hero-note" id="hero-note" data-i18n="heroNote">Open the official service and use the session already signed in to Chrome.</p>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><span>↗</span></div>
+    </section>
+
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="search" type="search" data-i18n-placeholder="searchPlaceholder" data-i18n-aria="searchLabel" placeholder="Search Google, ChatGPT, Manus…" autocomplete="off" aria-label="Search services">
+      <span class="search-keys" aria-hidden="true"><kbd>/</kbd><kbd>Ctrl/⌘ K</kbd></span>
+    </div>
+    <p class="search-shortcut-hint" data-i18n="searchShortcutHelp">Search shortcut: / or Ctrl/⌘+K.</p>
+
+    <nav class="filters" id="filters" aria-label="Filter services" data-i18n-aria="categoryFiltersLabel"></nav>
+
+    <section class="collection-panel" aria-labelledby="collections-title">
+      <div class="collection-heading">
+        <div class="collection-titlegroup">
+          <h2 id="collections-title" data-i18n="collectionsTitle">Collections</h2>
+          <p id="collection-hint" data-i18n="collectionHint">Group shortcuts for projects, roles, or workflows.</p>
+        </div>
+        <div class="collection-actions">
+          <button id="collection-new" class="compare-toggle" type="button" data-i18n="newCollection">New collection</button>
+          <button id="collection-edit-mode" class="compare-toggle" type="button" aria-pressed="false" data-i18n="manageCollection">Edit members</button>
+          <button id="collection-edit" class="compare-toggle" type="button" disabled data-i18n="editCollection">Edit name</button>
+          <button id="collection-open" class="compare-toggle" type="button" disabled data-i18n="openCollection">Open collection</button>
+        </div>
+      </div>
+      <nav class="collection-filters" id="collection-filters" aria-label="Filter by collection" data-i18n-aria="collectionFilterLabel"></nav>
+      <p id="collection-note" class="collection-note" data-i18n="collectionModeNote" hidden>Choose shortcuts below to add or remove them from this collection.</p>
+    </section>
+
+    <section class="toolbar" aria-label="Shortcut filters and actions" data-i18n-aria="shortcutToolbarLabel">
+      <span id="results-label" role="status" aria-live="polite">All services</span>
+      <label class="favorite-filter"><input id="favorites-only" type="checkbox"><span id="favorites-label" data-i18n="favorites">Favorites</span></label>
+      <label class="favorite-filter"><input id="recent-only" type="checkbox"><span id="recents-label" data-i18n="recents">Recent</span></label>
+      <label class="favorite-filter"><input id="custom-only" type="checkbox"><span data-i18n="customOnly">Custom</span></label>
+      <button id="reorder-toggle" class="compare-toggle" type="button" aria-pressed="false" data-i18n="reorderShortcuts">Reorder</button>
+      <button id="add-service" class="compare-toggle" type="button" data-i18n="addService">Add service</button>
+      <button id="visibility-toggle" class="compare-toggle" type="button" aria-pressed="false" data-i18n="manageShortcuts">Manage shortcuts</button>
+      <button id="compare-toggle" class="compare-toggle" type="button" aria-pressed="false" data-i18n="compareTwo">◫ Compare 2</button>
+      <button id="accounts-toggle" class="compare-toggle" type="button" aria-pressed="false" data-i18n="accountsTwo">◎ 2 accounts</button>
+      <button id="sections-toggle" class="compare-toggle" type="button" aria-pressed="false" data-i18n="sectionsToggle">▦ Open 2–4 windows</button>
+    </section>
+    <section class="backup-toolbar" aria-label="Backup and restore" data-i18n-aria="backupToolbarLabel">
+      <div class="backup-actions">
+        <button id="export-backup" class="compare-toggle" type="button" data-i18n="exportBackup">Export backup</button>
+        <button id="import-backup" class="compare-toggle" type="button" data-i18n="importBackup">Import backup</button>
+        <input id="backup-file" type="file" accept=".json,application/json" hidden>
+      </div>
+      <p data-i18n="backupNote">Local JSON backup includes preferences and custom shortcuts, never passwords. Import replaces current saved preferences.</p>
+    </section>
+
+    <p id="visibility-hint" class="visibility-hint" data-i18n="visibilityHint" hidden>Choose which shortcuts appear in the panel. Disabled shortcuts stay hidden until re-enabled.</p>
+    <p id="reorder-hint" class="visibility-hint" data-i18n="reorderHint" hidden>Use the move buttons to change shortcut order. Your order is saved on this device.</p>
+
+    <section id="selection-bar" class="selection-bar" hidden>
+      <div class="selection-copy"><strong id="selection-count">Choose one service</strong><span id="selection-hint">Choose services for an action.</span><span id="section-limit-note" class="section-limit-note" data-i18n="sectionsLimitNote" hidden>These are windows in the same Chrome profile, not four isolated logins.</span></div>
+      <label id="section-count-control" class="section-count-control" hidden><span data-i18n="sectionsCountLabel">Windows</span><select id="section-count" aria-label="Windows" data-i18n-aria="sectionsCountLabel"><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option></select></label>
+      <button id="open-pair" type="button" disabled>Open ↗</button>
+    </section>
+    <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
+
+    <section id="service-list" class="service-list" aria-label="Services" data-i18n-aria="serviceListLabel"></section>
+    <p id="empty-state" class="empty-state" hidden data-i18n="emptySearch">No services found. Try another search or category.</p>
+
+    <footer class="footer-note">
+      <span class="privacy-dot" aria-hidden="true"></span>
+      <div class="footer-copy">
+        <p id="privacy-note" data-i18n="privacy">LogMe96 does not store passwords. Use Chrome Password Manager to save and fill credentials.</p>
+        <a id="password-manager" href="https://passwords.google.com/" target="_blank" rel="noopener noreferrer" data-i18n="passwordLink">Manage passwords</a>
+      </div>
+    </footer>
+  </main>
+
+  <dialog id="custom-dialog" class="custom-dialog">
+    <form id="custom-form" novalidate>
+      <h2 id="custom-dialog-title" data-i18n="addServiceTitle">Add a custom shortcut</h2>
+      <label for="custom-name" data-i18n="serviceName">Service name</label>
+      <input id="custom-name" type="text" maxlength="60" autocomplete="off" required data-i18n-placeholder="customNamePlaceholder" placeholder="e.g. My company dashboard">
+      <label for="custom-url" data-i18n="serviceUrl">HTTPS service URL</label>
+      <input id="custom-url" type="url" maxlength="2048" autocomplete="url" required data-i18n-placeholder="customUrlPlaceholder" placeholder="https://example.com/login">
+      <div class="custom-visual-fields">
+        <label for="custom-icon" data-i18n="customIconLabel">Shortcut monogram</label>
+        <input id="custom-icon" type="text" maxlength="4" autocomplete="off" data-i18n-placeholder="customIconPlaceholder" placeholder="e.g. AC">
+        <label for="custom-color" data-i18n="customColorLabel">Card color</label>
+        <input id="custom-color" type="color" value="#59d6b0" aria-label="Card color" data-i18n-aria="customColorLabel">
+      </div>
+      <p class="dialog-note" data-i18n="customIconNote">Choose 1–4 letters or characters for the icon.</p>
+      <p class="dialog-note" data-i18n="customServiceNote">HTTPS addresses only. Do not put passwords in the URL.</p>
+      <p id="custom-error" class="dialog-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button id="custom-cancel" class="compare-toggle" type="button" data-i18n="cancel">Cancel</button>
+        <button class="dialog-save" type="submit" data-i18n="save">Save shortcut</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="collection-dialog" class="custom-dialog">
+    <form id="collection-form" novalidate>
+      <h2 id="collection-dialog-title" data-i18n="collectionDialogTitle">New collection</h2>
+      <label for="collection-name" data-i18n="collectionName">Collection name</label>
+      <input id="collection-name" type="text" maxlength="40" autocomplete="off" required data-i18n-placeholder="collectionNamePlaceholder" placeholder="e.g. Work">
+      <p id="collection-error" class="dialog-error" role="alert" hidden></p>
+      <div class="dialog-actions collection-dialog-actions">
+        <button id="collection-delete" class="compare-toggle danger-button" type="button" data-i18n="deleteCollection" hidden>Delete</button>
+        <button id="collection-cancel" class="compare-toggle" type="button" data-i18n="cancel">Cancel</button>
+        <button class="dialog-save" type="submit" data-i18n="save">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
