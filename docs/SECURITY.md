@@ -1,52 +1,66 @@
-# Privacidade e segurança
+# Security and Privacy
 
-## Escopo desta declaração
+## Scope of this statement
 
-Este documento descreve o comportamento observável no pacote LogMe96 v1.5.0. Não constitui auditoria independente de segurança nem substitui a revisão do código e dos serviços de terceiros.
+This document describes the behavior represented by the supplied LogMe96 v1.5.0 package. It is not an independent security audit and does not assess the security, privacy, or availability of third-party websites opened by the extension.
 
-## Dados tratados pela extensão
+## Data handled by the extension
 
-O LogMe96 utiliza `chrome.storage.local` para guardar preferências e dados de organização, incluindo idioma, tema, layout, favoritos, serviços recentes, atalhos personalizados, visibilidade, ordem e coleções.
+LogMe96 uses `chrome.storage.local` to save user preferences and organization data, including:
 
-O catálogo-base de serviços está distribuído no arquivo `services.json`.
+- Interface language, theme, and layout.
+- Favorite and recently used service IDs.
+- Custom shortcuts.
+- Shortcut visibility and custom ordering.
+- User-created collections and their service IDs.
+- The currently selected collection.
 
-## O que a extensão não faz
+The built-in catalog of services is shipped in `services.json`.
 
-O pacote não implementa:
+## What the extension does not implement
 
-- Armazenamento de senhas.
-- Leitura ou preenchimento de credenciais.
-- Acesso a cookies dos sites.
-- Leitura do conteúdo das páginas de terceiros.
-- Transmissão de dados para um backend próprio.
-- Analytics ou telemetria integrados.
-- Automação de login nos provedores.
+The supplied package does not implement:
 
-A permissão declarada no manifesto é `storage`.
+- Password storage.
+- Credential reading or autofill.
+- Access to cookies belonging to destination websites.
+- Reading the content of third-party pages.
+- Transmission of user preferences to a proprietary backend.
+- Integrated analytics or telemetry.
+- Automated sign-in to third-party providers.
 
-## URLs personalizadas
+The only permission declared in `manifest.json` is `storage`.
 
-Os atalhos personalizados aceitam apenas endereços HTTPS. A validação rejeita URLs que incluam usuário ou senha embutidos. Ao exportar um backup, a extensão remove parâmetros de consulta com nomes comuns associados a senhas, tokens, segredos, credenciais, chaves e assinaturas, além de remover fragmentos que contenham nomes reconhecidos como sensíveis.
+## Custom URL handling
 
-Esse filtro reduz a exposição acidental, mas não pode garantir que todo segredo possível seja identificado. Evite inserir informações confidenciais em qualquer parte de uma URL.
+Custom shortcuts accept HTTPS URLs only. URLs containing an embedded username or password are rejected.
+
+When exporting a backup, the extension removes query parameters with common names associated with passwords, tokens, secrets, credentials, keys, and signatures. It also removes fragments containing recognized sensitive names.
+
+This filtering can reduce accidental exposure, but it cannot guarantee that every possible secret or proprietary value will be detected. Do not put confidential information in any part of a URL, including its path.
 
 ## Backups
 
-O backup é um arquivo JSON local. Ele pode conter URLs de atalhos personalizados e dados de organização. Proteja o arquivo como qualquer outro dado pessoal ou operacional. A importação substitui as preferências salvas atuais após confirmação e validação.
+A backup is a local JSON file. It may contain custom shortcut URLs and user organization data. Protect exported backup files as you would any other personal or operational information.
 
-## Autenticação de terceiros
+Importing a backup replaces the current saved preferences after the user confirms the operation and the file passes validation. The built-in service catalog is not stored in the backup.
 
-O usuário autentica-se diretamente nos sites de destino. As sessões são controladas pelo perfil normal ou anônimo do Chrome. O LogMe96 não garante isolamento entre contas em janelas normais do mesmo perfil.
+## Third-party authentication and browser sessions
 
-## Recomendações
+Users sign in directly on the destination websites. Session behavior is controlled by Chrome's normal and incognito browsing contexts.
 
-- Use o Gerenciador de senhas do Chrome para credenciais.
-- Não inclua senhas, tokens ou chaves nas URLs.
-- Baixe a extensão somente de uma origem em que confie.
-- Revise o código e as alterações antes de instalar versões modificadas.
-- Proteja os backups exportados.
-- Para sessões realmente independentes, use perfis separados do navegador.
+LogMe96 does not guarantee account isolation between normal windows belonging to the same Chrome profile. Normal windows share that profile's session. Incognito windows share the same incognito session with one another.
 
-## Reportar vulnerabilidade
+## Recommended practices
 
-Antes de publicar um endereço de contato de segurança, o mantenedor deve definir um canal oficial de recebimento e um prazo de resposta. Até que esse canal seja configurado, reporte problemas por uma issue privada ou pelo mecanismo de contato seguro disponível na hospedagem do repositório. Evite publicar detalhes exploráveis de uma vulnerabilidade ainda não corrigida.
+- Use Chrome Password Manager or another trusted password manager for credentials.
+- Do not include passwords, tokens, API keys, or other secrets in URLs.
+- Install the extension only from a source you trust.
+- Review source code and changes before installing modified builds.
+- Store exported backups in a protected location.
+- Use separate browser profiles when genuinely independent login sessions are required.
+- Review destination websites' own privacy and security practices independently.
+
+## Reporting a vulnerability
+
+Repository maintainers should configure an official private reporting channel before publishing a security contact address. If GitHub private vulnerability reporting is enabled for the repository, use that feature. Otherwise, contact the maintainer through an established private channel. Avoid posting exploitable details of an unpatched vulnerability in a public issue.

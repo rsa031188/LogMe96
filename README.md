@@ -1,372 +1,221 @@
 <div align="center">
   <img src="icons/icon128.png" width="88" alt="LogMe96 icon">
   <h1>LogMe96</h1>
-  <p><strong>Sua central de acesso, organização e produtividade para serviços online.</strong></p>
+  <p><strong>Your centralized hub for accessing, organizing, and managing online services.</strong></p>
   <p>
     <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white" alt="Chrome Manifest V3">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-1.5.0-202A36" alt="Versão 1.5.0">
-    <img src="https://img.shields.io/badge/Cat%C3%A1logo-300%20servi%C3%A7os-16A085" alt="300 serviços">
-    <img src="https://img.shields.io/badge/Idiomas-5-8E6AC8" alt="5 idiomas">
-    <img src="https://img.shields.io/badge/Armazenamento-local-16A085" alt="Armazenamento local">
+    <img src="https://img.shields.io/badge/Version-1.5.0-202A36" alt="Version 1.5.0">
+    <img src="https://img.shields.io/badge/Catalog-300%20services-16A085" alt="300 services">
+    <img src="https://img.shields.io/badge/Languages-5-8E6AC8" alt="5 languages">
+    <img src="https://img.shields.io/badge/Storage-local-16A085" alt="Local storage">
   </p>
-  <p><em>Menos tempo procurando ferramentas. Mais tempo fazendo o trabalho acontecer.</em></p>
+  <p><em>Spend less time searching for tools and more time getting work done.</em></p>
 </div>
 
 ---
 
-## Visão geral
+## Overview
 
-O **LogMe96** é uma extensão para Google Chrome desenvolvida sobre **Manifest V3**. Ela reúne, em um painel de acesso rápido, um catálogo integrado de 300 serviços online e ferramentas para organizar a rotina de navegação: pesquisa instantânea, filtros, favoritos, histórico recente, coleções, atalhos próprios e abertura coordenada de janelas.
+**LogMe96** is a Google Chrome extension built on **Manifest V3**. It brings a curated catalog of 300 online services into one full-page dashboard, together with practical tools for organizing everyday browsing: instant search, category filters, favorites, recently used services, custom shortcuts, collections, and coordinated multi-window workflows.
 
-Em vez de manter dezenas de favoritos espalhados pela barra do navegador, o usuário encontra seus serviços em uma interface única, personalizável e persistente. O painel abre em uma aba completa do Chrome, oferecendo espaço para pesquisar, organizar e trabalhar com vários serviços lado a lado.
+Instead of keeping dozens of scattered bookmarks, users can find and arrange their frequently used services in one customizable interface. Clicking the extension icon opens the dashboard in a new Chrome tab, providing more room to search, organize, and work with multiple services.
 
-> **Importante:** o LogMe96 organiza e abre endereços de serviços. Ele não realiza autenticação automática, não armazena senhas e não cria perfis ou sessões independentes de navegador.
+> **Important:** LogMe96 organizes and opens service URLs. It does not automate sign-in, store passwords, create browser profiles, or provide arbitrary independent login sessions.
 
-## Por que usar o LogMe96?
+## Why LogMe96?
 
-| Benefício | O que oferece |
+| Benefit | What it provides |
 |---|---|
-| **Acesso centralizado** | Catálogo integrado com 300 serviços online, organizado por categorias. |
-| **Navegação mais rápida** | Busca por nome ou domínio, filtros e atalhos de teclado. |
-| **Organização por contexto** | Favoritos, serviços recentes, coleções e ordem personalizada. |
-| **Fluxo de trabalho flexível** | Compare dois serviços ou abra o mesmo endereço em duas a quatro janelas. |
-| **Personalização** | Atalhos HTTPS próprios, cores, monogramas, tema e layout. |
-| **Continuidade** | Backup JSON para exportar e restaurar preferências e configurações. |
-| **Acessibilidade internacional** | Interface em português, inglês, espanhol, alemão e francês. |
-| **Privacidade por concepção** | Preferências armazenadas localmente, sem servidor ou analytics integrados. |
+| **Centralized access** | An integrated catalog of 300 online services organized into 20 categories. |
+| **Faster navigation** | Search by service name or domain, category filters, and keyboard shortcuts. |
+| **Context-based organization** | Favorites, recent services, custom collections, and custom ordering. |
+| **Flexible workflows** | Compare two services or open one service in two to four Chrome windows. |
+| **Personalization** | Custom HTTPS shortcuts, colors, monograms, themes, and layouts. |
+| **Portability** | Export and restore user preferences through a local JSON backup. |
+| **International interface** | English, Portuguese, Spanish, German, and French. |
+| **Local-first design** | User preferences are stored locally; no proprietary backend or integrated analytics are included. |
 
-## Recursos em detalhes
+## Feature overview
 
-### 1. Catálogo de 300 serviços
+### 1. A catalog of 300 online services
 
-O catálogo acompanha a extensão no arquivo `services.json`. Cada registro possui identificador, nome, categoria, domínio e URL de destino. Na versão 1.5.0, os serviços estão distribuídos em 20 grupos:
+The built-in catalog is shipped in `services.json`. Each record contains an ID, display name, category, domain, and destination URL. The 300 entries are distributed across 20 categories:
 
-| Categoria interna | Quantidade | Categoria interna | Quantidade |
+| Category | Entries | Category | Entries |
 |---|---:|---|---:|
-| Inteligência artificial (`ai`) | 35 | Streaming (`streaming`) | 30 |
-| ERP (`erp`) | 25 | Redes Meta (`social_meta`) | 20 |
-| Escritório (`office`) | 20 | Desenvolvimento (`development`) | 18 |
-| Produtividade (`productivity`) | 16 | Reuniões (`meetings`) | 15 |
-| Google (`google`) | 12 | Redes sociais (`social`) | 12 |
+| Artificial intelligence (`ai`) | 35 | Streaming (`streaming`) | 30 |
+| ERP (`erp`) | 25 | Meta social services (`social_meta`) | 20 |
+| Office (`office`) | 20 | Development (`development`) | 18 |
+| Productivity (`productivity`) | 16 | Meetings (`meetings`) | 15 |
+| Google (`google`) | 12 | Social networks (`social`) | 12 |
 | CRM (`crm`) | 12 | Microsoft (`microsoft`) | 10 |
-| Nuvem (`cloud`) | 10 | Design (`design`) | 10 |
-| Finanças (`finance`) | 10 | Compras (`shopping`) | 10 |
-| Educação (`education`) | 10 | Desenvolvimento em nuvem (`cloud_dev`) | 10 |
-| Marketing (`marketing`) | 8 | Viagens (`travel`) | 7 |
+| Cloud (`cloud`) | 10 | Design (`design`) | 10 |
+| Finance (`finance`) | 10 | Shopping (`shopping`) | 10 |
+| Education (`education`) | 10 | Cloud development (`cloud_dev`) | 10 |
+| Marketing (`marketing`) | 8 | Travel (`travel`) | 7 |
 
-Os nomes exibidos e as categorias são traduzidos pela camada de internacionalização. O catálogo-base é fornecido com a extensão; os atalhos personalizados são armazenados separadamente nas preferências locais.
+The catalog is bundled with the extension. User-created shortcuts are stored separately in local preferences and are not added to the bundled catalog file.
 
-### 2. Pesquisa, filtros e descoberta
+### 2. Search, filters, and discovery
 
-- Pesquise serviços pelo nome ou domínio.
-- Combine a pesquisa com os filtros de categoria.
-- Restrinja a visualização a favoritos, serviços recentes ou atalhos personalizados.
-- Use os filtros de coleção para trabalhar por projeto, cliente, equipe ou contexto.
-- A lista é atualizada conforme os critérios são alterados.
+- Search services by name or domain.
+- Combine text search with category filters.
+- Narrow the results to favorites, recently used services, or custom shortcuts.
+- Use collections to focus on a particular project, client, team, or workflow.
+- The displayed service list updates as filters and search terms change.
 
-**Atalhos de pesquisa:** pressione `/` ou `Ctrl/⌘ + K` para focar a busca.
+**Keyboard shortcuts:** press `/` or `Ctrl/⌘ + K` to focus the search field.
 
-### 3. Favoritos e serviços recentes
+### 3. Favorites and recent services
 
-Marque serviços importantes como favoritos e consulte os acessos recentes. A lista de recentes mantém até 12 identificadores. Esses dados são persistidos no armazenamento local do Chrome.
+Mark frequently used services as favorites and quickly revisit recent destinations. The recent-services list stores up to 12 service IDs. These preferences are saved locally through Chrome storage.
 
-### 4. Coleções personalizadas
+### 4. Custom collections
 
-Crie coleções para agrupar serviços por projeto, função ou rotina — por exemplo, *Marketing*, *Desenvolvimento*, *Clientes* ou *Operação diária*.
+Create collections to group services by project, role, client, or routine — for example, *Marketing*, *Development*, *Clients*, or *Daily operations*.
 
-É possível:
+You can:
 
-1. Criar uma coleção e atribuir um nome.
-2. Filtrar o catálogo pela coleção selecionada.
-3. Adicionar ou remover serviços no modo de edição de membros.
-4. Renomear ou excluir uma coleção.
-5. Abrir os serviços ativos da coleção em uma nova janela do Chrome, como abas.
+1. Create a collection and give it a name.
+2. Select the collection to filter the catalog.
+3. Add or remove services using the member-editing mode.
+4. Rename or delete a collection.
+5. Open the active services in a new Chrome window, with each service opened as a tab.
 
-A versão atual aceita até 100 coleções. Cada coleção mantém os identificadores dos serviços associados.
+The current version supports up to 100 collections. Each collection stores the IDs of its associated services.
 
-### 5. Atalhos personalizados
+### 5. Custom shortcuts
 
-Adicione ferramentas internas, painéis de clientes ou serviços que não estejam no catálogo-base. Cada atalho permite configurar:
+Add internal tools, client dashboards, or services that are not part of the built-in catalog. Each custom shortcut supports:
 
-- Nome com até 60 caracteres.
-- Endereço HTTPS (até 2.048 caracteres no campo de entrada).
-- Monograma visual de até quatro caracteres.
-- Cor personalizada para o cartão.
+- A name of up to 60 characters.
+- An HTTPS destination URL (up to 2,048 characters in the input field).
+- A visual monogram of up to four characters.
+- A custom card color.
 
-Os atalhos podem ser editados e removidos. O sistema valida o endereço, rejeita protocolos diferentes de HTTPS, URLs com usuário/senha embutidos e duplicações de endereço normalizado.
+Shortcuts can be edited or deleted. The extension validates the destination URL, rejects protocols other than HTTPS, rejects URLs containing embedded usernames or passwords, and checks for duplicate normalized addresses.
 
-### 6. Organização visual
+### 6. Interface and visual organization
 
-Adapte o painel à sua forma de trabalhar:
+Adapt the dashboard to your workflow:
 
-- **Tema escuro ou claro:** escolha a aparência mais confortável.
-- **Grade confortável:** cartões em uma disposição ampla.
-- **Compacto:** cartões menores para visualizar mais itens.
-- **Lista:** uma coluna para leitura linear.
-- **Reordenação:** mova atalhos para cima ou para baixo; a ordem escolhida fica salva no dispositivo.
-- **Gerenciamento de visibilidade:** oculte atalhos que não fazem parte da rotina atual e reative-os quando necessário.
+- **Dark and light themes** for different viewing preferences.
+- **Comfortable grid** for larger service cards.
+- **Compact grid** to display more items at once.
+- **List layout** for a single-column browsing experience.
+- **Custom ordering** to move shortcuts up or down and preserve the chosen order locally.
+- **Visibility management** to hide shortcuts that are not currently needed and restore them later.
 
-### 7. Comparação e abertura de janelas
+### 7. Comparison and multi-window workflows
 
-O LogMe96 oferece três modos de abertura:
+LogMe96 provides three window-opening workflows:
 
-| Modo | Comportamento | Uso recomendado |
+| Mode | Behavior | Suggested use |
 |---|---|---|
-| **Comparar 2** | Abre dois serviços selecionados em duas janelas normais, posicionadas lado a lado. | Comparar painéis, referências ou ferramentas. |
-| **2 contas** | Abre o mesmo serviço em uma janela normal e outra anônima. | Trabalhar com uma sessão normal e uma sessão anônima. |
-| **Abrir 2–4 janelas** | Abre o mesmo endereço em duas, três ou quatro janelas normais, organizadas em duas colunas. | Visualizar o mesmo painel em diferentes janelas. |
+| **Compare 2** | Opens two selected services in separate normal Chrome windows, positioned side by side when screen dimensions allow. | Compare dashboards, references, or tools. |
+| **2 Accounts** | Opens the same service once in a normal window and once in an incognito window. | Use a normal browsing session alongside an incognito session. |
+| **Open 2–4 Windows** | Opens the same URL in two, three, or four normal Chrome windows arranged in two columns. | View the same dashboard in multiple windows. |
 
-**Limite importante sobre sessões:** janelas normais compartilham o mesmo perfil e os mesmos dados de sessão do Chrome. Todas as janelas anônimas abertas compartilham a mesma sessão anônima. Portanto, abrir quatro janelas não equivale a criar quatro contas independentes. O modo **2 contas** depende de o usuário habilitar a opção **Permitir no modo anônimo** nas configurações da extensão (`chrome://extensions`).
+**Session limitation:** normal windows belonging to the same Chrome profile share the profile's cookies and session data. Incognito windows share the same incognito session with one another. Therefore, opening four windows does **not** create four independent accounts. The **2 Accounts** mode requires the user to enable **Allow in incognito** for LogMe96 in Chrome's extension details (`chrome://extensions`).
 
-Para contas realmente isoladas, utilize perfis separados do Chrome ou navegadores diferentes. A extensão não inicia outro navegador de forma autônoma. Uma integração com aplicativos locais exigiria um componente auxiliar instalado e uma integração Native Messaging — não incluídos nesta distribuição.
+For genuinely separate login sessions, use separate Chrome profiles or different browsers. LogMe96 does not launch another browser by itself. An optional Native Messaging integration could be developed separately, but it would require a locally installed and registered native host, as well as the `nativeMessaging` permission. That component is **not** included in this package. See the [Chrome Native Messaging documentation](https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging).
 
-### 8. Backup e restauração
+### 8. Local backup and restore
 
-Use **Exportar backup** para baixar um arquivo JSON com as preferências e configurações pessoais. Use **Importar backup** para restaurá-las em uma instalação compatível.
+**Export backup** downloads a local JSON file containing user preferences and organization data, including language, theme, layout, favorites, recent services, custom shortcuts, visibility settings, collections, and service order.
 
-O backup contempla:
+**Import backup** accepts the LogMe96 backup format, validates the file and its data, enforces a 2 MB size limit, and replaces the currently saved preferences after confirmation. The built-in catalog of 300 services is already included in the extension package and is not duplicated in the backup.
 
-- Idioma da interface.
-- Tema e layout.
-- Favoritos e serviços recentes.
-- Atalhos personalizados.
-- Atalhos ocultos e ordem personalizada.
-- Coleções, membros e coleção selecionada.
+LogMe96 does not save or export passwords. During backup export, query parameters and URL fragments with commonly used credential, token, or key names are removed. Do not put secrets in URLs — especially in the URL path. Use Chrome Password Manager for credentials.
 
-O catálogo-base de 300 serviços não é duplicado no backup. A importação valida o formato e a versão, limita o arquivo a **2 MB** e substitui as preferências atualmente salvas. Faça uma exportação antes de importar caso queira preservar o estado atual.
+## Privacy and permissions
 
-**Proteção de URLs:** durante a exportação, parâmetros de consulta e fragmentos com nomes comuns de credenciais, tokens e chaves são removidos. Isso não substitui boas práticas: não coloque segredos em URLs, especialmente no caminho do endereço.
+LogMe96 is designed around local preference storage:
 
-## Experiência visual
+- The manifest declares only the `storage` permission.
+- User preferences and organization data are saved using `chrome.storage.local`.
+- The extension does not implement password storage, credential reading or autofill, access to website cookies, or reading the content of third-party pages.
+- This package does not include a proprietary backend, integrated analytics, or telemetry.
+- Sign-in takes place directly on each destination website. LogMe96 does not automate provider authentication.
 
-A interface foi concebida como um painel de produtividade, não como uma simples lista de favoritos. A hierarquia visual conduz o usuário do contexto geral para a ação:
+For a detailed scope statement, see [`docs/SECURITY.md`](docs/SECURITY.md).
 
-1. **Cabeçalho:** identidade LogMe96, seletor de idioma e contador de serviços.
-2. **Barra de aparência:** tema e densidade de apresentação.
-3. **Área de destaque:** mensagem principal e orientação de uso.
-4. **Pesquisa e categorias:** descoberta rápida e refinamento do catálogo.
-5. **Coleções:** organização de atalhos por contexto.
-6. **Barra de ações:** favoritos, recentes, gerenciamento, comparação e janelas.
-7. **Área de serviços:** cartões com ações de acesso e gerenciamento.
-8. **Rodapé de privacidade:** lembrete de que as senhas devem ser gerenciadas pelo Chrome.
+## Installation
 
-A interface utiliza CSS responsivo, com ajustes para telas menores. A apresentação dos cartões pode ser alternada entre grade, compacto e lista.
+This release is not published on the Chrome Web Store. Install it manually as an unpacked extension:
 
-<!-- Sugestão para o mantenedor: adicione capturas reais em docs/images/ e substitua os exemplos abaixo por imagens do build publicado. -->
+1. Download or clone this repository and extract the ZIP if needed.
+2. Open `chrome://extensions` in Google Chrome.
+3. Enable **Developer mode**.
+4. Select **Load unpacked**.
+5. Choose the `LogMe96` folder — the folder containing `manifest.json`.
+6. Pin the LogMe96 icon to the Chrome toolbar. Click it to open the dashboard in a new tab.
 
-### Capturas de tela recomendadas
+To update an unpacked installation, replace the existing extension files with the new release files and click **Reload** on the extension card at `chrome://extensions`.
 
-Para tornar o repositório ainda mais demonstrativo, inclua estas capturas reais da extensão:
+## Project structure
 
-| Arquivo sugerido | O que mostrar |
-|---|---|
-| `docs/images/dashboard-dark.png` | Painel completo no tema escuro, com busca e categorias. |
-| `docs/images/dashboard-light.png` | O mesmo painel no tema claro. |
-| `docs/images/collections.png` | Coleções e edição de membros. |
-| `docs/images/custom-shortcut.png` | Formulário de criação de atalho personalizado. |
-| `docs/images/window-modes.png` | Exemplo dos modos de abertura de janelas. |
-| `docs/images/backup.png` | Ações de exportação e importação de backup. |
-
-Não são incluídas capturas fictícias: as imagens devem ser obtidas da extensão em execução para representar fielmente a versão publicada.
-
-## Instalação no Google Chrome
-
-> A versão 1.5.0 deste pacote é distribuída para instalação manual. Ela **não está publicada na Chrome Web Store**.
-
-1. Baixe o ZIP desta versão e extraia o conteúdo.
-2. Abra `chrome://extensions` no Google Chrome.
-3. Ative **Modo do desenvolvedor**.
-4. Clique em **Carregar sem compactação**.
-5. Selecione a pasta `LogMe96` extraída — a pasta que contém `manifest.json`.
-6. Fixe o ícone LogMe96 na barra de extensões para facilitar o acesso.
-7. Clique no ícone: o painel será aberto em uma nova aba.
-
-### Atualizar uma instalação existente
-
-1. Faça um backup pelo painel, se desejar preservar suas preferências.
-2. Substitua os arquivos da pasta da extensão pelos arquivos da nova versão.
-3. Volte a `chrome://extensions` e clique em **Recarregar** no cartão do LogMe96.
-
-### Permitir o modo anônimo (opcional)
-
-Para utilizar o modo **2 contas**:
-
-1. Abra `chrome://extensions`.
-2. Localize o LogMe96 e abra **Detalhes**.
-3. Ative **Permitir no modo anônimo**.
-4. Retorne ao painel e use o modo **2 contas**.
-
-O Chrome controla essa permissão; ela não é ativada automaticamente pela extensão.
-
-## Requisitos e compatibilidade
-
-- Google Chrome com suporte a extensões Manifest V3.
-- Permissão de armazenamento local (`storage`).
-- Conexão com a internet para acessar os serviços de terceiros.
-- Permissão de navegação anônima do Chrome, somente se o modo **2 contas** for utilizado.
-
-O pacote declara apenas a permissão `storage`. Não declara permissões de acesso a todas as páginas, cookies, histórico de navegação ou gerenciamento de senhas.
-
-## Arquitetura técnica
-
-A extensão é implementada com tecnologias nativas da plataforma Chrome: HTML, CSS e JavaScript, sem dependência de servidor remoto ou etapa de build identificada no pacote.
-
-```mermaid
-flowchart TD
-    U[Usuário] --> I[Ícone da extensão]
-    I --> SW[Service Worker - Manifest V3]
-    SW --> TAB[Nova aba dashboard.html]
-    TAB --> UI[Interface HTML + CSS]
-    UI --> JS[popup.js - lógica da aplicação]
-    JS --> I18N[i18n.js - idiomas e categorias]
-    JS --> CAT[services.json - catálogo base]
-    JS <--> STORE[chrome.storage.local]
-    JS --> API[Chrome APIs: tabs e windows]
-    API --> WEB[Serviços online de terceiros]
+```text
+LogMe96/
+├── manifest.json          # Manifest V3 metadata, permissions, icons, action
+├── service-worker.js      # Opens the full dashboard when the action is clicked
+├── dashboard.html         # Full-page dashboard markup
+├── dashboard.css         # Dashboard layout and responsive page styles
+├── popup.js              # Application logic, state, storage, and window workflows
+├── popup.css             # Shared interface styles
+├── i18n.js                # UI strings and category names in five languages
+├── services.json          # Built-in catalog of 300 services
+├── icons/                 # PNG icons (16, 32, 48, and 128 px)
+├── README.md              # Project overview and installation guide
+├── CHANGELOG.md           # Release history
+└── docs/
+    ├── USER_GUIDE.md      # Step-by-step user instructions
+    ├── ARCHITECTURE.md    # Components, data model, and technical flows
+    └── SECURITY.md        # Privacy and security scope
 ```
 
-### Componentes do pacote
+## Technical notes
 
-| Arquivo | Responsabilidade |
+- **Platform:** Google Chrome extension.
+- **Extension standard:** Manifest V3.
+- **Version:** `1.5.0`.
+- **Implementation:** HTML, CSS, JavaScript, and JSON.
+- **Declared permission:** `storage`.
+- **Persistence:** `chrome.storage.local`.
+- **Background component:** `service-worker.js`.
+- **Build step:** no build pipeline is declared in this distribution; the extension files are loaded directly by Chrome.
+
+## Known limitations
+
+- The extension opens third-party websites; their names, URLs, availability, and sign-in processes may change independently.
+- Sign-in and authentication are not automated.
+- Multiple normal windows in the same Chrome profile do not provide isolated account sessions.
+- The package does not create browser profiles or launch separate browsers.
+- Native Messaging is not included.
+- This release has not been published on the Chrome Web Store.
+- The package's validation notes do not claim that third-party authentication flows, Chrome Web Store publication, or screen-reader testing were completed.
+
+## Documentation
+
+| Document | Description |
 |---|---|
-| `manifest.json` | Identidade, versão, ícones, Manifest V3, permissões e service worker. |
-| `service-worker.js` | Escuta o clique no ícone e abre `dashboard.html` em uma nova aba. |
-| `dashboard.html` | Estrutura da interface do painel completo. |
-| `dashboard.css` | Ajustes de layout e responsividade do painel. |
-| `popup.js` | Inicialização, renderização, filtros, coleções, atalhos, janelas e backup. Apesar do nome histórico, é utilizado pelo painel completo. |
-| `popup.css` | Estilos principais, componentes e temas da interface. |
-| `i18n.js` | Traduções da interface e nomes de categorias em cinco idiomas. |
-| `services.json` | Catálogo-base com 300 serviços. |
-| `icons/` | Ícones PNG de 16, 32, 48 e 128 pixels. |
+| [User Guide](docs/USER_GUIDE.md) | Installation, search, shortcuts, collections, window modes, and backups. |
+| [Architecture](docs/ARCHITECTURE.md) | Extension components, storage keys, validation rules, and data flows. |
+| [Security & Privacy](docs/SECURITY.md) | Permissions, data handling, URL validation, backups, and limitations. |
+| [Changelog](CHANGELOG.md) | Changes and validation notes for version 1.5.0. |
 
-### Fluxo de inicialização
+## Validation notes for this release
 
-1. O painel aplica os textos do idioma inicial.
-2. Carrega `services.json` por meio de `chrome.runtime.getURL()`.
-3. Recupera as preferências com `chrome.storage.local.get()`.
-4. Valida e normaliza atalhos personalizados, identificadores, coleções e ordem.
-5. Aplica idioma, tema e layout.
-6. Renderiza categorias, filtros e cartões.
+The source package's release notes report checks for JavaScript syntax, manifest and catalog JSON validity, 300 unique service IDs, category and language data, and correspondence between JavaScript selectors and HTML IDs. They also report automated exercises using mocked Chrome APIs for backup/import, invalid backup rejection, URL parameter filtering, custom shortcut editing, collection membership and opening, reordering, and creation of four normal windows.
 
-### Modelo de dados do catálogo
+Mocked API tests do not replace installation and testing in a real Chrome environment. Authentication on third-party services and Chrome Web Store publication are outside the scope of those recorded checks.
 
-Cada serviço-base utiliza a seguinte estrutura conceitual:
+## Contributing
 
-```json
-{
-  "id": "gmail",
-  "name": "Gmail",
-  "category": "google",
-  "domain": "mail.google.com",
-  "url": "https://mail.google.com"
-}
-```
+Contributions should preserve stable service IDs, validate destination URLs, keep interface translations synchronized across all five supported languages, and maintain the principle of minimal declared permissions. When changing the backup schema or window workflows, update the documentation and test valid, invalid, and legacy data paths.
 
-Os atalhos personalizados acrescentam `custom: true`, `icon` e `color`, além dos campos de identificação, nome, categoria, domínio e URL.
+Before submitting a change, review the relevant files and describe the behavior that was tested. Do not add remote data collection, analytics, or new permissions without an explicit privacy and security review.
 
-### Persistência local
+## License
 
-As preferências são armazenadas por meio de `chrome.storage.local`. Entre as chaves utilizadas estão `favorites`, `language`, `customServices`, `recent`, `disabledServices`, `uiPreferences`, `collections`, `serviceOrder` e `activeCollection`.
-
-O catálogo oficial é carregado do arquivo distribuído com a extensão; não é necessário copiá-lo para o armazenamento local.
-
-## Privacidade e segurança
-
-A privacidade é uma característica estrutural do LogMe96:
-
-- Não existe backend ou serviço de analytics integrado ao pacote.
-- A extensão não lê, preenche, transmite ou armazena senhas.
-- Não acessa cookies nem o conteúdo das páginas abertas nos serviços.
-- Não implementa automação de login ou autenticação nos provedores.
-- As preferências e os dados de organização ficam no armazenamento local do Chrome.
-- Atalhos personalizados aceitam somente URLs HTTPS e rejeitam credenciais embutidas na URL.
-- O backup remove parâmetros e fragmentos que correspondam a nomes comuns de segredos; ainda assim, o usuário deve evitar inserir credenciais em URLs.
-
-O Gerenciador de senhas do Chrome continua sendo o local recomendado para guardar e preencher credenciais: [passwords.google.com](https://passwords.google.com/).
-
-Consulte [Política de segurança e privacidade](docs/SECURITY.md) para os limites e recomendações operacionais.
-
-## Desenvolvimento e validação
-
-### Tecnologias
-
-- HTML5 e CSS3.
-- JavaScript.
-- Chrome Extensions API — Manifest V3.
-- `chrome.storage.local`, `chrome.action`, `chrome.tabs`, `chrome.windows` e verificação de acesso anônimo.
-- JSON para o catálogo e para os arquivos de backup.
-
-### Executar localmente
-
-Não há etapa de compilação indicada nesta distribuição. Para desenvolver:
-
-1. Clone ou baixe o repositório.
-2. Abra `chrome://extensions`.
-3. Ative o Modo do desenvolvedor.
-4. Carregue a pasta que contém `manifest.json`.
-5. Após alterar os arquivos, use **Recarregar** na página de extensões.
-6. Abra o painel e valide o fluxo alterado.
-
-### Verificações documentadas para a versão 1.5.0
-
-A validação registrada para esta entrega incluiu:
-
-- Sintaxe dos três scripts JavaScript.
-- JSON válido no manifesto e no catálogo.
-- 300 IDs únicos no catálogo.
-- Oito grupos de categorias apresentados pela camada de internacionalização.
-- Presença de traduções da interface em cinco idiomas.
-- Correspondência entre seletores JavaScript e IDs HTML.
-- Testes com APIs do Chrome simuladas para backup e importação, arquivo inválido, saneamento de URLs, edição de atalhos, membros de coleções, abertura de coleção, reordenação e criação de quatro janelas normais.
-
-Essas verificações não substituem testes manuais no Chrome real. A autenticação em serviços de terceiros, a publicação na Chrome Web Store e testes completos com leitores de tela não fazem parte da validação declarada desta entrega.
-
-## Limitações conhecidas
-
-- O LogMe96 abre serviços de terceiros; nomes, URLs, interfaces e políticas de login desses serviços podem mudar independentemente da extensão.
-- A autenticação é realizada pelo próprio serviço e pelo perfil do Chrome utilizado.
-- Janelas normais do mesmo perfil compartilham cookies e sessões.
-- Janelas anônimas abertas simultaneamente compartilham a mesma sessão anônima.
-- A extensão não cria perfis de navegador nem inicia outros navegadores.
-- Native Messaging não está implementado neste pacote.
-- A versão ainda não foi publicada na Chrome Web Store.
-- Testes de autenticação de terceiros e validação completa com tecnologias assistivas não foram realizados nesta entrega.
-
-## Roteiro de evolução sugerido
-
-As ideias abaixo são possibilidades de evolução, não funcionalidades já implementadas:
-
-- Processo automatizado de atualização e validação do catálogo.
-- Testes automatizados de interface em navegadores reais.
-- Capturas de tela e demonstrações de fluxos para a documentação.
-- Avaliação de integração opcional com Native Messaging para fluxos que necessitem de aplicativos externos.
-- Preparação e revisão do pacote para eventual publicação na Chrome Web Store.
-
-## Contribuição
-
-Contribuições são bem-vindas. Para propor uma melhoria:
-
-1. Abra uma *issue* descrevendo o problema ou a proposta.
-2. Explique o comportamento esperado e, quando possível, inclua passos para reproduzir.
-3. Para alterações visuais, inclua capturas reais antes/depois.
-4. Para alterações no catálogo, preserve IDs únicos, URLs HTTPS e a estrutura dos registros.
-5. Para alterações de interface, considere os cinco idiomas suportados.
-6. Envie um *pull request* com escopo claro e uma descrição dos testes realizados.
-
-## Documentação complementar
-
-- [Guia do usuário](docs/USER_GUIDE.md)
-- [Arquitetura e estrutura técnica](docs/ARCHITECTURE.md)
-- [Privacidade e segurança](docs/SECURITY.md)
-- [Histórico de alterações](CHANGELOG.md)
-
-## Licença
-
-A licença de distribuição não está declarada nos arquivos desta versão. Antes de reutilizar, modificar ou redistribuir o código, o mantenedor deve adicionar um arquivo `LICENSE` com os termos aplicáveis.
-
----
-
-<div align="center">
-  <strong>LogMe96 — seus serviços favoritos, organizados em um só lugar.</strong><br>
-  <sub>Documentação referente ao pacote LogMe96 v1.5.0.</sub>
-</div>
+No license file was included in the supplied source package. Unless the repository owner adds a license, the code should not be assumed to be available for unrestricted reuse, modification, or redistribution.

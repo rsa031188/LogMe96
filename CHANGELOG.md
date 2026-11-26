@@ -1,37 +1,43 @@
-# Histórico de alterações
+# Changelog
+
+All notable changes to LogMe96 are documented in this file.
 
 ## [1.5.0] — 2026-11-22
 
-### Recursos e experiência
-- Catálogo integrado com 300 serviços.
-- Painel completo aberto em uma nova aba do Chrome.
-- Interface em inglês por padrão, com suporte a português, espanhol, alemão e francês.
-- Pesquisa com `/` e `Ctrl/⌘ + K`.
-- Filtros por categoria, favoritos, recentes, atalhos personalizados e coleções.
-- Criação, edição e remoção de atalhos personalizados com nome, URL HTTPS, monograma e cor.
-- Coleções personalizadas com edição de membros e abertura dos serviços como abas em uma nova janela.
-- Reordenação e controle de visibilidade dos atalhos.
-- Tema claro/escuro e layouts grade/compacto/lista.
-- Comparação de dois serviços em janelas lado a lado.
-- Abertura do mesmo serviço em duas a quatro janelas.
-- Modo de abertura em janela normal e anônima, sujeito à permissão do Chrome.
-- Exportação e importação de backup JSON local.
+### Features and user experience
 
-### Segurança e privacidade
-- Permissão declarada limitada a `storage`.
-- Validação de URLs HTTPS para atalhos personalizados.
-- Rejeição de URLs personalizadas com credenciais embutidas.
-- Validação de formato, versão, tamanho e estrutura do backup.
-- Remoção de parâmetros e fragmentos com nomes comuns de credenciais durante a exportação.
-- Nenhum armazenamento de senhas, backend ou analytics integrado.
+- Integrated catalog containing 300 online services.
+- Full dashboard opens in a new Chrome tab.
+- English interface by default, with Portuguese, Spanish, German, and French support.
+- Search shortcuts: `/` and `Ctrl/⌘ + K`.
+- Filters for categories, favorites, recent services, custom shortcuts, and collections.
+- Create, edit, and delete custom shortcuts with a name, HTTPS URL, monogram, and color.
+- Custom collections with member editing and the ability to open active services as tabs in a new window.
+- Shortcut reordering and visibility controls.
+- Light and dark themes, plus grid, compact, and list layouts.
+- Side-by-side comparison of two services in separate windows.
+- Open the same service in two to four normal Chrome windows.
+- Normal/incognito window mode, subject to Chrome's incognito permission.
+- Local JSON backup export and import.
 
-### Validação registrada
-- Verificação de sintaxe dos scripts JavaScript e validade dos JSON.
-- Verificação dos 300 IDs únicos, categorias, idiomas e seletores da interface.
-- Exercícios automatizados com APIs do Chrome simuladas para fluxos de backup, atalhos, coleções, ordenação e janelas.
+### Security and privacy
 
-### Limitações documentadas
-- Não cria perfis de navegador nem sessões independentes arbitrárias.
-- Não automatiza autenticação em serviços de terceiros.
-- Não inclui integração Native Messaging.
-- Não está publicada na Chrome Web Store.
+- The manifest declares only the `storage` permission.
+- HTTPS validation for custom shortcut URLs.
+- Custom URLs containing embedded credentials are rejected.
+- Backup format, version, size, and structure validation.
+- Common credential-related query parameters and recognized sensitive fragments are removed during backup export.
+- No password storage, proprietary backend, or integrated analytics are included.
+
+### Recorded validation
+
+- JavaScript syntax checks and JSON validity checks for the manifest and catalog.
+- Checks for 300 unique service IDs, category data, language data, and JavaScript selectors matching HTML IDs.
+- Automated exercises using mocked Chrome APIs for backup/import, invalid backup handling, URL parameter filtering, custom shortcut editing, collection membership and opening, reordering, and opening four normal windows.
+
+### Known limitations
+
+- Does not create browser profiles or arbitrary independent sessions.
+- Does not automate authentication on third-party services.
+- Does not include a Native Messaging integration.
+- Not published on the Chrome Web Store in this release.

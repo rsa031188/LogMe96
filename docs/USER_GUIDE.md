@@ -1,106 +1,110 @@
-# Guia do usuário — LogMe96
+# LogMe96 User Guide
 
-Este guia apresenta os principais fluxos da extensão LogMe96 v1.5.0.
+This guide explains the main workflows available in LogMe96 v1.5.0.
 
-## 1. Abrir o painel
+## 1. Open the dashboard
 
-Depois de instalar a extensão, fixe o ícone LogMe96 na barra do Chrome. Clique nele para abrir o painel em uma nova aba.
+After installing the extension, pin the LogMe96 icon to the Chrome toolbar. Click the icon to open the full dashboard in a new tab.
 
-## 2. Encontrar um serviço
+## 2. Find a service
 
-1. Digite o nome ou domínio na caixa de pesquisa.
-2. Se preferir, pressione `/` ou `Ctrl/⌘ + K` para focar a pesquisa.
-3. Selecione uma categoria para reduzir os resultados.
-4. Use os filtros **Favoritos**, **Recentes** ou **Personalizados** quando quiser restringir ainda mais a lista.
-5. Clique no cartão ou na ação de abertura do serviço para acessar o site.
+1. Type a service name or domain into the search field.
+2. Alternatively, press `/` or `Ctrl/⌘ + K` to focus the search field.
+3. Select a category to narrow the results.
+4. Use **Favorites**, **Recent**, or **Custom** filters to focus the list further.
+5. Select a service card or its open action to visit the destination website.
 
-## 3. Favoritar e organizar
+## 3. Add favorites and organize shortcuts
 
-Marque os serviços usados com frequência como favoritos. Para alterar a ordem, ative **Reordenar** e use os controles de mover para cima ou para baixo. A ordem fica salva localmente.
+Mark frequently used services as favorites for quick access. To change the order of shortcuts, enable **Reorder** and use the move-up or move-down controls. Your chosen order is saved locally.
 
-Em **Gerenciar atalhos**, você pode controlar quais serviços aparecem no painel. Um atalho oculto não é apagado: pode ser reativado no modo de gerenciamento.
+In **Manage shortcuts**, you can choose which services appear on the dashboard. Hiding a shortcut does not delete it; you can make it visible again in the management view.
 
-## 4. Criar um atalho personalizado
+## 4. Create a custom shortcut
 
-1. Clique em **Adicionar serviço**.
-2. Informe um nome.
-3. Informe uma URL que comece com `https://`.
-4. Opcionalmente, escolha um monograma de até quatro caracteres e uma cor.
-5. Salve o formulário.
+1. Select **Add service**.
+2. Enter a name.
+3. Enter a destination URL beginning with `https://`.
+4. Optionally choose a monogram of up to four characters and a card color.
+5. Save the form.
 
-Para editar um atalho, use a ação de edição do cartão. Para removê-lo, use a ação de exclusão correspondente.
+To change a shortcut, use its edit action. To remove it, use the corresponding delete action.
 
-**Dica de segurança:** não adicione senhas, tokens ou chaves em URLs. A extensão não é um cofre de credenciais.
+**Security tip:** do not place passwords, access tokens, or API keys in URLs. LogMe96 is not a credential vault.
 
-## 5. Criar uma coleção
+## 5. Create a collection
 
-1. Na área **Coleções**, escolha **Nova coleção**.
-2. Informe um nome com até 40 caracteres.
-3. Selecione a coleção criada.
-4. Ative **Editar membros**.
-5. Use as ações dos cartões para adicionar ou remover serviços.
-6. Ao terminar, encerre o modo de edição.
+1. In the **Collections** area, select **New collection**.
+2. Enter a name of up to 40 characters.
+3. Select the new collection.
+4. Enable **Edit members**.
+5. Use the service-card actions to add or remove services.
+6. Exit member-editing mode when finished.
 
-Para abrir a coleção, selecione-a e clique em **Abrir coleção**. Os serviços ativos serão abertos como abas em uma nova janela.
+To open a collection, select it and choose **Open collection**. The active services are opened as tabs in a new Chrome window.
 
-## 6. Comparar dois serviços
+## 6. Compare two services
 
-1. Ative **Comparar 2**.
-2. Selecione dois serviços.
-3. Confirme a abertura.
+1. Enable **Compare 2**.
+2. Select two services.
+3. Confirm the action.
 
-O Chrome abrirá duas janelas normais, posicionadas lado a lado quando as dimensões de tela permitirem.
+Chrome opens two normal windows and positions them side by side when the available screen dimensions allow it.
 
-## 7. Abrir o mesmo serviço em várias janelas
+## 7. Open one service in multiple windows
 
-1. Ative **Abrir 2–4 janelas**.
-2. Selecione um serviço.
-3. Escolha duas, três ou quatro janelas.
-4. Confirme a abertura.
+1. Enable **Open 2–4 Windows**.
+2. Select a service.
+3. Choose two, three, or four windows.
+4. Confirm the action.
 
-As janelas são organizadas em duas colunas. Elas pertencem ao mesmo perfil normal do Chrome e compartilham a sessão de navegação.
+The windows are arranged in two columns. They belong to the same normal Chrome profile and share its browsing session.
 
-## 8. Usar o modo 2 contas
+## 8. Use 2 Accounts mode
 
-O modo abre o mesmo serviço uma vez em uma janela normal e outra em uma janela anônima. Para funcionar, é necessário habilitar **Permitir no modo anônimo** em `chrome://extensions` > LogMe96 > Detalhes.
+This mode opens the same service once in a normal window and once in an incognito window. To enable it, open `chrome://extensions`, select **Details** for LogMe96, and turn on **Allow in incognito**.
 
-Isso não equivale a criar duas sessões anônimas: a janela normal usa a sessão do perfil e todas as janelas anônimas compartilham a sessão anônima.
+This does not create two arbitrary independent sessions: the normal window uses the normal Chrome profile session, and all incognito windows share the same incognito session.
 
-## 9. Exportar e importar configurações
+## 9. Export and import your settings
 
-- **Exportar backup:** baixa um arquivo JSON com suas preferências, favoritos, atalhos personalizados, coleções, visibilidade e ordem.
-- **Importar backup:** valida o arquivo e substitui as preferências salvas atuais.
+- **Export backup:** downloads a JSON file containing preferences, favorites, recent services, custom shortcuts, visibility settings, collections, and service order.
+- **Import backup:** validates the file and replaces the currently saved preferences after confirmation.
 
-O arquivo deve ter no máximo 2 MB e seguir o formato LogMe96. O catálogo-base não é incluído no backup. Recomenda-se exportar o estado atual antes de importar outro arquivo.
+The file must be no larger than 2 MB and must use the LogMe96 backup format. The built-in 300-service catalog is not included in the backup because it is bundled with the extension. Export your current settings before importing another backup if you may need to restore them.
 
-## 10. Personalizar a aparência e o idioma
+## 10. Change the appearance and language
 
-No topo do painel, selecione:
+Use the controls in the dashboard to select:
 
-- Tema **escuro** ou **claro**.
-- Layout **grade**, **compacto** ou **lista**.
-- Idioma **português**, **inglês**, **espanhol**, **alemão** ou **francês**.
+- **Dark** or **light** theme.
+- **Grid**, **compact**, or **list** layout.
+- **English**, **Portuguese**, **Spanish**, **German**, or **French** interface language.
 
-As preferências ficam salvas localmente.
+Your preferences are saved locally.
 
-## Dúvidas frequentes
+## Frequently asked questions
 
-### O LogMe96 guarda minhas senhas?
+### Does LogMe96 store my passwords?
 
-Não. A extensão não lê, armazena, preenche ou transmite senhas. Utilize o Gerenciador de senhas do Chrome.
+No. The extension does not read, store, fill in, or transmit passwords. Use Chrome Password Manager for credentials.
 
-### Posso abrir quatro contas diferentes ao mesmo tempo?
+### Can I open four different accounts at the same time?
 
-Não apenas com quatro janelas normais. Elas compartilham o mesmo perfil e a mesma sessão. Para contas isoladas, use perfis diferentes do Chrome ou navegadores separados.
+Not simply by opening four normal windows. Normal windows in the same Chrome profile share the same profile and session. For separate accounts, use different Chrome profiles or separate browsers.
 
-### O modo 2 contas abre duas sessões independentes?
+### Does 2 Accounts mode open two independent sessions?
 
-Ele abre uma janela normal e uma anônima. A sessão anônima é separada da sessão normal, mas todas as janelas anônimas compartilham a mesma sessão anônima.
+It opens one normal window and one incognito window. The incognito session is separate from the normal profile session, but all incognito windows share the same incognito session.
 
-### O backup inclui os 300 serviços?
+### Does the backup include all 300 built-in services?
 
-Não. O catálogo-base já acompanha o pacote. O backup contém apenas preferências e dados de organização do usuário.
+No. The built-in catalog is included in the extension package. A backup contains user preferences and organization data, not a duplicate of the catalog.
 
-### O LogMe96 funciona sem internet?
+### Does LogMe96 work without an internet connection?
 
-O painel e os dados locais podem carregar, mas os sites de terceiros precisam de conexão para serem acessados e utilizados.
+The dashboard and locally stored preferences may load, but third-party websites require an internet connection to be accessed and used.
+
+### Is LogMe96 available in the Chrome Web Store?
+
+The supplied v1.5.0 package is not published in the Chrome Web Store. It can be installed manually as an unpacked extension through Chrome Developer mode.
